@@ -1,0 +1,1986 @@
+{
+  "unit": {
+    "id": "enx-u05",
+    "name": "词形转换短空（教辅高频）",
+    "group": "专项",
+    "order": 5,
+    "desc": "只填词形变化的关键部分，适合语法填空前的快速回忆。",
+    "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+    "items": [
+      {
+        "id": "enx-u05-i01",
+        "title": "care → careful / carefully",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "care n. 关心；照顾 v. 关心；在意",
+          "careful adj. 仔细的；carefully adv. 仔细地",
+          "careless adj. 粗心的；carelessly adv. 粗心地；carelessness n. 粗心"
+        ],
+        "note": "注意 -ful / -less 成对记忆；副词分别加 -ly。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "Please be ____ (care) when you cross the road. 过马路时请小心。",
+            "answer": "careful",
+            "accept": [
+              "careful"
+            ],
+            "normalize": "en",
+            "explain": "be 动词后作表语，用形容词 careful。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "He drove so ____ (care) that he ran into a tree. 他开车如此粗心，结果撞到了树上。",
+            "answer": "carelessly",
+            "accept": [
+              "carelessly"
+            ],
+            "normalize": "en",
+            "explain": "修饰动词 drove，用副词 carelessly；so...that 结构中要填副词。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i02",
+        "title": "quick → quickly",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "quick adj. 快的；迅速的",
+          "quickly adv. 快地；迅速地",
+          "quickly 常修饰动词；quick 也可作副词，但口语色彩更浓。"
+        ],
+        "note": "多数形容词直接加 -ly 变副词；quickly 主要修饰动作。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The boy ran ____ (quick) to the playground. 男孩快速跑向操场。",
+            "answer": "quickly",
+            "accept": [
+              "quickly"
+            ],
+            "normalize": "en",
+            "explain": "修饰 ran，用副词 quickly。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i03",
+        "title": "happy → happily / happiness",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "happy adj. 高兴的；幸福的",
+          "happily adv. 高兴地；幸福地",
+          "happiness n. 幸福；快乐"
+        ],
+        "note": "以辅音字母 + y 结尾，变 y 为 i 再加 -ly 或 -ness。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The children played ____ (happy) in the garden. 孩子们在花园里快乐地玩耍。",
+            "answer": "happily",
+            "accept": [
+              "happily"
+            ],
+            "normalize": "en",
+            "explain": "修饰 played，用副词 happily；happy 变 y 为 i 加 -ly。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "Health and ____ (happy) are more important than money. 健康和幸福比金钱更重要。",
+            "answer": "happiness",
+            "accept": [
+              "happiness"
+            ],
+            "normalize": "en",
+            "explain": "and 连接并列名词，用 happiness；happy 变 y 为 i 加 -ness。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i04",
+        "title": "easy → easily",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "easy adj. 容易的；轻松的",
+          "easily adv. 容易地；轻易地",
+          "easier / easiest 是 easy 的比较级和最高级。"
+        ],
+        "note": "副词 easily 变 y 为 i 加 -ly；形容词比较级直接加 -er。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "You can ____ (easy) find the station on the map. 你可以很容易地在地图上找到车站。",
+            "answer": "easily",
+            "accept": [
+              "easily"
+            ],
+            "normalize": "en",
+            "explain": "修饰 find，用副词 easily。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i05",
+        "title": "true → truly / truth",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "true adj. 真的；真实的",
+          "truly adv. 真正地；确实",
+          "truth n. 真相；事实",
+          "true → truly 去 e 加 -ly，只保留一个 l。"
+        ],
+        "note": "true → truly 去 e 加 -ly；truth 是名词，注意拼写。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "I ____ (true) hope you will enjoy your stay here. 我真心希望你会喜欢这里。",
+            "answer": "truly",
+            "accept": [
+              "truly"
+            ],
+            "normalize": "en",
+            "explain": "修饰 hope，用副词 truly；拼写为 t-r-u-l-y。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "You should tell your parents the ____ (true). 你应该告诉父母真相。",
+            "answer": "truth",
+            "accept": [
+              "truth"
+            ],
+            "normalize": "en",
+            "explain": "the 后需要名词，true 的名词是 truth。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i06",
+        "title": "good / well → better / best",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "good adj. 好的",
+          "well adv. 好地；身体健康的",
+          "better 是比较级，best 是最高级；good 和 well 共用。"
+        ],
+        "note": "good 修饰名词或作表语；well 修饰动词。比较级 better，最高级 best。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "This year's harvest is ____ (good) than last year's. 今年的收成比去年好。",
+            "answer": "better",
+            "accept": [
+              "better"
+            ],
+            "normalize": "en",
+            "explain": "than 提示比较级；good 的比较级是 better。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "She is the ____ (good) singer in our class. 她是我们班最好的歌手。",
+            "answer": "best",
+            "accept": [
+              "best"
+            ],
+            "normalize": "en",
+            "explain": "in our class 提示三者以上比较，用最高级 best。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i07",
+        "title": "gentle → gently",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "gentle adj. 温柔的；轻柔的",
+          "gently adv. 温柔地；轻轻地",
+          "gentleman n. 绅士"
+        ],
+        "note": "-le 结尾的形容词变副词时，去 e 加 -y：gentle → gently。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The nurse spoke ____ (gentle) to the frightened child. 护士温柔地对受惊的孩子说话。",
+            "answer": "gently",
+            "accept": [
+              "gently"
+            ],
+            "normalize": "en",
+            "explain": "修饰 spoke，用副词 gently；去 e 加 -y。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i08",
+        "title": "simple → simply / simpler",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "simple adj. 简单的；朴素的",
+          "simply adv. 简单地；仅仅；简直",
+          "simpler / simplest 是比较级和最高级；simplicity n. 简单；朴素"
+        ],
+        "note": "-le 结尾去 e 加 -y 变副词 simply；比较级直接加 -r。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "This question is ____ (simple) than the one we did yesterday. 这道题比我们昨天做的那道简单。",
+            "answer": "simpler",
+            "accept": [
+              "simpler"
+            ],
+            "normalize": "en",
+            "explain": "than 提示比较级；simple 的比较级是 simpler。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "He explained the rule ____ (simple) so that everyone could understand. 他简单地解释了规则，让每个人都能理解。",
+            "answer": "simply",
+            "accept": [
+              "simply"
+            ],
+            "normalize": "en",
+            "explain": "修饰 explained，用副词 simply；simple 去 e 加 -y。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i09",
+        "title": "possible → possibly / possibility",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "possible adj. 可能的",
+          "possibly adv. 可能地；也许",
+          "possibility n. 可能性；可能的事",
+          "impossible adj. 不可能的"
+        ],
+        "note": "possible 去 e 加 -ly 变 possibly；名词 possibility。注意与 probable / probably 区分。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The meeting will ____ (possible) be put off until next week. 会议可能会推迟到下周。",
+            "answer": "possibly",
+            "accept": [
+              "possibly"
+            ],
+            "normalize": "en",
+            "explain": "修饰 be put off，用副词 possibly。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "There is a ____ (possible) that the flight will be delayed. 航班可能会延误。",
+            "answer": "possibility",
+            "accept": [
+              "possibility"
+            ],
+            "normalize": "en",
+            "explain": "a 后接名词，possibility 表示“可能性”。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i10",
+        "title": "terrible → terribly",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "terrible adj. 可怕的；糟糕的；极坏的",
+          "terribly adv. 可怕地；非常；糟糕地"
+        ],
+        "note": "-le 结尾去 e 加 -y：terrible → terribly，不要写成 terriblly。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The plan failed ____ (terrible), so we had to start again. 计划糟糕地失败了，所以我们不得不重新开始。",
+            "answer": "terribly",
+            "accept": [
+              "terribly"
+            ],
+            "normalize": "en",
+            "explain": "修饰 failed，用副词 terribly。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i11",
+        "title": "beauty → beautiful / beautifully",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "beauty n. 美；美人；美好的事物",
+          "beautiful adj. 美丽的；漂亮的",
+          "beautifully adv. 美丽地；出色地"
+        ],
+        "note": "beauty 变 y 为 i 加 -ful 构成 beautiful，再加 -ly 构成 beautifully。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The garden looks ____ (beauty) in spring. 春天花园看起来很美。",
+            "answer": "beautiful",
+            "accept": [
+              "beautiful"
+            ],
+            "normalize": "en",
+            "explain": "look 作系动词，后接形容词 beautiful。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "She sang the song ____ (beauty). 她优美地唱了这首歌。",
+            "answer": "beautifully",
+            "accept": [
+              "beautifully"
+            ],
+            "normalize": "en",
+            "explain": "修饰 sang，用副词 beautifully。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i12",
+        "title": "success → successful / successfully",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "success n. 成功；成功的人或事",
+          "successful adj. 成功的",
+          "successfully adv. 成功地",
+          "succeed v. 成功"
+        ],
+        "note": "succeed 去 -ceed 变 -cess 构成 success；形容词加 -ful，副词再加 -ly。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The event was very ____ (success) and everyone enjoyed it. 这次活动非常成功，每个人都很喜欢。",
+            "answer": "successful",
+            "accept": [
+              "successful"
+            ],
+            "normalize": "en",
+            "explain": "was 后作表语，用形容词 successful。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "They ____ (success) completed the task ahead of time. 他们提前成功完成了任务。",
+            "answer": "successfully",
+            "accept": [
+              "successfully"
+            ],
+            "normalize": "en",
+            "explain": "修饰 completed，用副词 successfully。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i13",
+        "title": "danger → dangerous / dangerously",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "danger n. 危险；危险的人或事物",
+          "dangerous adj. 危险的",
+          "dangerously adv. 危险地",
+          "be in danger 处于危险中；be dangerous 是危险的"
+        ],
+        "note": "danger 加 -ous 变 dangerous，再加 -ly。注意 be in danger 与 be dangerous 的区别。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "Swimming in this river is ____ (danger). 在这条河里游泳很危险。",
+            "answer": "dangerous",
+            "accept": [
+              "dangerous"
+            ],
+            "normalize": "en",
+            "explain": "is 后作表语，用形容词 dangerous。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "He drove ____ (danger) and nearly hit a bike. 他危险地驾驶，差点撞到一辆自行车。",
+            "answer": "dangerously",
+            "accept": [
+              "dangerously"
+            ],
+            "normalize": "en",
+            "explain": "修饰 drove，用副词 dangerously。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i14",
+        "title": "health → healthy / healthily",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "health n. 健康",
+          "healthy adj. 健康的；有益健康的",
+          "healthily adv. 健康地",
+          "unhealthy adj. 不健康的"
+        ],
+        "note": "health 变 y 为 i 加 -y 构成 healthy；副词 healthily。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "Eating more vegetables helps us stay ____ (health). 多吃蔬菜有助于我们保持健康。",
+            "answer": "healthy",
+            "accept": [
+              "healthy"
+            ],
+            "normalize": "en",
+            "explain": "系动词 stay 后接形容词 healthy。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "She eats ____ (health) and exercises every day. 她吃得健康，并且每天锻炼。",
+            "answer": "healthily",
+            "accept": [
+              "healthily"
+            ],
+            "normalize": "en",
+            "explain": "修饰 eats，用副词 healthily。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i15",
+        "title": "luck → lucky / luckily",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "luck n. 运气；好运",
+          "lucky adj. 幸运的",
+          "luckily adv. 幸运地；幸亏",
+          "unlucky adj. 不幸的；unluckily adv. 不幸地"
+        ],
+        "note": "luck 加 -y 变 lucky；变 y 为 i 加 -ly 变 luckily。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "You are ____ (luck) to have such kind friends. 你很幸运，有这样善良的朋友。",
+            "answer": "lucky",
+            "accept": [
+              "lucky"
+            ],
+            "normalize": "en",
+            "explain": "are 后作表语，用形容词 lucky。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "We ____ (luck) arrived at the station just before the train left. 我们幸运地在火车开走前赶到了车站。",
+            "answer": "luckily",
+            "accept": [
+              "luckily"
+            ],
+            "normalize": "en",
+            "explain": "修饰 arrived，用副词 luckily；注意变 y 为 i 加 -ly。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i16",
+        "title": "hope → hopeful / hopeless",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "hope n. 希望 v. 希望",
+          "hopeful adj. 怀有希望的；有希望的",
+          "hopeless adj. 无望的；绝望的",
+          "hopefully adv. 有希望地；但愿"
+        ],
+        "note": "-ful 表示“充满……”，-less 表示“没有……”，成对记忆。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "We are ____ (hope) that the weather will improve soon. 我们希望天气很快转好。",
+            "answer": "hopeful",
+            "accept": [
+              "hopeful"
+            ],
+            "normalize": "en",
+            "explain": "are 后作表语，用形容词 hopeful。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "The situation looked ____ (hope), but they did not give up. 形势看似无望，但他们没有放弃。",
+            "answer": "hopeless",
+            "accept": [
+              "hopeless"
+            ],
+            "normalize": "en",
+            "explain": "look 后作表语，用形容词 hopeless。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i17",
+        "title": "use → useful / useless",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "use n. 使用；用途 v. 使用",
+          "useful adj. 有用的",
+          "useless adj. 无用的",
+          "usefully adv. 有用地；uselessly adv. 无用地"
+        ],
+        "note": "use 加 -ful / -less 构成反义形容词；It is useful to do sth. 表示“做某事有用”。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "This dictionary is very ____ (use) for learning English. 这本词典对学英语很有用。",
+            "answer": "useful",
+            "accept": [
+              "useful"
+            ],
+            "normalize": "en",
+            "explain": "is 后作表语，用形容词 useful。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "It is ____ (use) to argue with him; he never listens. 和他争论毫无用处；他从不听。",
+            "answer": "useless",
+            "accept": [
+              "useless"
+            ],
+            "normalize": "en",
+            "explain": "It is + adj. + to do sth. 结构，用形容词 useless。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i18",
+        "title": "nature → natural / naturally",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "nature n. 自然；天性",
+          "natural adj. 自然的；天生的",
+          "naturally adv. 自然地；理所当然地"
+        ],
+        "note": "nature 去 e 加 -al 变 natural，再加 -ly 变 naturally。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "This park is a ____ (nature) home for many birds. 这个公园是许多鸟儿的天然家园。",
+            "answer": "natural",
+            "accept": [
+              "natural"
+            ],
+            "normalize": "en",
+            "explain": "修饰 home，用形容词 natural。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "After years in the country, she spoke the local language ____ (nature). 在乡村生活多年后，她自然地说起了当地话。",
+            "answer": "naturally",
+            "accept": [
+              "naturally"
+            ],
+            "normalize": "en",
+            "explain": "修饰 spoke，用副词 naturally。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i19",
+        "title": "science → scientific / scientist",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "science n. 科学",
+          "scientific adj. 科学的",
+          "scientist n. 科学家",
+          "scientifically adv. 科学地"
+        ],
+        "note": "science 去 ce 变 t 加 -ific 构成 scientific；表示人用 scientist。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The experiment was designed in a ____ (science) way. 这个实验是以科学的方式设计的。",
+            "answer": "scientific",
+            "accept": [
+              "scientific"
+            ],
+            "normalize": "en",
+            "explain": "修饰 way，用形容词 scientific。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "She dreams of becoming a ____ (science) in the future. 她梦想将来成为一名科学家。",
+            "answer": "scientist",
+            "accept": [
+              "scientist"
+            ],
+            "normalize": "en",
+            "explain": "a 后接表示人的名词，用 scientist。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i20",
+        "title": "friend → friendly / friendship",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "friend n. 朋友",
+          "friendly adj. 友好的",
+          "friendship n. 友谊；友情",
+          "unfriendly adj. 不友好的"
+        ],
+        "note": "friend 加 -ly 构成形容词 friendly，不是副词；名词 friendship。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The new teacher is very ____ (friend) to us. 新老师对我们很友好。",
+            "answer": "friendly",
+            "accept": [
+              "friendly"
+            ],
+            "normalize": "en",
+            "explain": "is 后作表语，用形容词 friendly。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "Their ____ (friend) began in primary school and has lasted for years. 他们的友谊始于小学，已持续多年。",
+            "answer": "friendship",
+            "accept": [
+              "friendship"
+            ],
+            "normalize": "en",
+            "explain": "their 后接名词 friendship。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i21",
+        "title": "develop → development / developing",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "develop v. 发展；开发；培养",
+          "development n. 发展；开发",
+          "developing adj. 发展中的；developing countries 发展中国家",
+          "developed adj. 发达的；developed countries 发达国家"
+        ],
+        "note": "develop 加 -ment 变 development；现在分词 developing 可作定语表示“发展中的”。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The rapid ____ (develop) of technology has changed our daily life. 技术的快速发展改变了我们的日常生活。",
+            "answer": "development",
+            "accept": [
+              "development"
+            ],
+            "normalize": "en",
+            "explain": "the rapid 后接名词 development。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "China is still a ____ (develop) country. 中国仍然是一个发展中国家。",
+            "answer": "developing",
+            "accept": [
+              "developing"
+            ],
+            "normalize": "en",
+            "explain": "修饰 country，用形容词 developing。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i22",
+        "title": "improve → improvement / improved",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "improve v. 改善；提高",
+          "improvement n. 改善；改进",
+          "improved adj. 改进的；提高的",
+          "improving adj. 有改善的"
+        ],
+        "note": "improve 去 e 加 -ment 变 improvement；improved 作形容词时表示“经过改进的”。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "There has been a great ____ (improve) in his English this term. 这学期他的英语有了很大进步。",
+            "answer": "improvement",
+            "accept": [
+              "improvement"
+            ],
+            "normalize": "en",
+            "explain": "there has been 后接名词 improvement。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "The ____ (improve) service has brought the shop more customers. 改进后的服务给商店带来了更多顾客。",
+            "answer": "improved",
+            "accept": [
+              "improved"
+            ],
+            "normalize": "en",
+            "explain": "修饰 service，用形容词 improved。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i23",
+        "title": "achieve → achievement / achievable",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "achieve v. 达到；取得；实现",
+          "achievement n. 成就；成绩；达到",
+          "achievable adj. 可达到的；可实现的"
+        ],
+        "note": "achieve 去 e 加 -ment 变 achievement；achievable 是形容词，表示“可实现的”。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "Winning the first prize was a great ____ (achieve) for the team. 获得一等奖对这支队伍来说是一项巨大成就。",
+            "answer": "achievement",
+            "accept": [
+              "achievement"
+            ],
+            "normalize": "en",
+            "explain": "a great 后接名词 achievement。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "The goal is ____ (achieve) if we keep working hard. 如果我们坚持努力，这个目标是可以实现的。",
+            "answer": "achievable",
+            "accept": [
+              "achievable"
+            ],
+            "normalize": "en",
+            "explain": "is 后作表语，用形容词 achievable。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i24",
+        "title": "agree → agreement / disagree",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "agree v. 同意；赞成",
+          "agreement n. 同意；协议",
+          "disagree v. 不同意；disagreement n. 分歧",
+          "agree with sb. / agree to a plan"
+        ],
+        "note": "agree 加 -ment 变 agreement；表示否定用 disagree。注意 agree with 人、agree to 计划。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "After a long discussion, the two sides finally reached an ____ (agree). 经过长时间讨论，双方最终达成了协议。",
+            "answer": "agreement",
+            "accept": [
+              "agreement"
+            ],
+            "normalize": "en",
+            "explain": "reach an agreement 为固定搭配，用名词 agreement。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "I ____ (agree) with you on this point. 在这一点上我不同意你的看法。",
+            "answer": "disagree",
+            "accept": [
+              "disagree"
+            ],
+            "normalize": "en",
+            "explain": "根据“不同意”的语境，用动词 disagree。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i25",
+        "title": "decide → decision / decisive",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "decide v. 决定；下决心",
+          "decision n. 决定；抉择",
+          "decisive adj. 决定性的；果断的",
+          "decisively adv. 果断地"
+        ],
+        "note": "decide 去 de 变 s 加 -ion 构成 decision；decisive 是形容词。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "It was a difficult ____ (decide) for the family. 对这个家庭来说，这是一个艰难的决定。",
+            "answer": "decision",
+            "accept": [
+              "decision"
+            ],
+            "normalize": "en",
+            "explain": "a difficult 后接名词 decision。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "His support was ____ (decide) in winning the election. 他的支持在赢得选举中起了决定性作用。",
+            "answer": "decisive",
+            "accept": [
+              "decisive"
+            ],
+            "normalize": "en",
+            "explain": "was 后作表语，用形容词 decisive。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i26",
+        "title": "discuss → discussion",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "discuss v. 讨论；商量",
+          "discussion n. 讨论；商讨",
+          "under discussion 正在讨论中"
+        ],
+        "note": "discuss 加 -ion 变 discussion；注意不要写成 disscussion。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The problem is still under ____ (discuss). 这个问题仍在讨论中。",
+            "answer": "discussion",
+            "accept": [
+              "discussion"
+            ],
+            "normalize": "en",
+            "explain": "under discussion 是固定搭配，用名词 discussion。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i27",
+        "title": "suggest → suggestion",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "suggest v. 建议；暗示；表明",
+          "suggestion n. 建议",
+          "suggestive adj. 暗示性的；使人联想到的",
+          "suggest doing sth. 建议做某事"
+        ],
+        "note": "suggest 加 -ion 变 suggestion；suggest 后接动名词或从句，不用不定式。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "May I make a ____ (suggest)? 我可以提个建议吗？",
+            "answer": "suggestion",
+            "accept": [
+              "suggestion"
+            ],
+            "normalize": "en",
+            "explain": "a 后需要名词，suggestion 可数。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i28",
+        "title": "introduce → introduction / introductory",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "introduce v. 介绍；引进",
+          "introduction n. 介绍；引论；引进",
+          "introductory adj. 引论的；介绍的",
+          "introduce sb. to sb. 把某人介绍给某人"
+        ],
+        "note": "introduce 去 e 加 -tion 变 introduction；introductory 是形容词。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "Let me make a brief ____ (introduce) to our school. 让我简要介绍一下我们学校。",
+            "answer": "introduction",
+            "accept": [
+              "introduction"
+            ],
+            "normalize": "en",
+            "explain": "a brief 后接名词 introduction。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "The ____ (introduce) course gives students a general idea of the subject. 这门入门课程使学生对这门学科有总体了解。",
+            "answer": "introductory",
+            "accept": [
+              "introductory"
+            ],
+            "normalize": "en",
+            "explain": "修饰 course，用形容词 introductory。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i29",
+        "title": "choose → choice",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "choose v. 选择；挑选；决定",
+          "choice n. 选择；抉择；选择权",
+          "chose 是过去式，chosen 是过去分词",
+          "make a choice 做出选择"
+        ],
+        "note": "choose 是动词，choice 是名词；注意 chose / chosen 的拼写。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "It was hard to make a ____ (choose) between the two jobs. 在这两份工作之间做出选择很难。",
+            "answer": "choice",
+            "accept": [
+              "choice"
+            ],
+            "normalize": "en",
+            "explain": "a 后接名词 choice；choose 是动词。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i30",
+        "title": "explain → explanation",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "explain v. 解释；说明",
+          "explanation n. 解释；说明",
+          "explanatory adj. 解释性的；说明性的",
+          "explain sth. to sb. 向某人解释某事"
+        ],
+        "note": "explain 去 ain 变 anation 构成 explanation，注意拼写。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The teacher gave us a clear ____ (explain) of the rule. 老师清楚地向我们解释了这条规则。",
+            "answer": "explanation",
+            "accept": [
+              "explanation"
+            ],
+            "normalize": "en",
+            "explain": "a clear 后接名词 explanation。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i31",
+        "title": "describe → description / descriptive",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "describe v. 描述；形容",
+          "description n. 描述；描写；说明",
+          "descriptive adj. 描写的；描述性的",
+          "describe...as... 把……描述为……"
+        ],
+        "note": "describe 去 be 变 p 加 -tion 构成 description；descriptive 是形容词。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The police asked the witness for a detailed ____ (describe) of the man. 警方要求目击者详细描述那个男子。",
+            "answer": "description",
+            "accept": [
+              "description"
+            ],
+            "normalize": "en",
+            "explain": "a detailed 后接名词 description。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "The writer uses ____ (describe) language to make the scene vivid. 作者使用描写性的语言使场景生动。",
+            "answer": "descriptive",
+            "accept": [
+              "descriptive"
+            ],
+            "normalize": "en",
+            "explain": "修饰 language，用形容词 descriptive。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i32",
+        "title": "grow → growth / growing",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "grow v. 生长；成长；种植；变得",
+          "growth n. 生长；增长；发展",
+          "growing adj. 不断增长的；成长的",
+          "grown adj. 长大的；成年的"
+        ],
+        "note": "grow 加 -th 变 growth；growing 作定语表示“不断增长的”。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The city has seen rapid ____ (grow) in recent years. 近年来这座城市发展迅速。",
+            "answer": "growth",
+            "accept": [
+              "growth"
+            ],
+            "normalize": "en",
+            "explain": "rapid 后接名词 growth。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "The ____ (grow) number of visitors has brought new business to the town. 不断增加的游客给小镇带来了新生意。",
+            "answer": "growing",
+            "accept": [
+              "growing"
+            ],
+            "normalize": "en",
+            "explain": "修饰 number，用形容词 growing。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i33",
+        "title": "lose → loss / lost",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "lose v. 丢失；失去；输掉",
+          "loss n. 损失；丧失；失败",
+          "lost adj. 丢失的；迷路的；失去的",
+          "lose heart 泄气；lose weight 减肥"
+        ],
+        "note": "lose 去 e 加 -t 变 lost；名词是 loss，注意不要写成 lose。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The heavy flood caused great ____ (lose) to the village. 大洪水给村庄造成了巨大损失。",
+            "answer": "loss",
+            "accept": [
+              "loss"
+            ],
+            "normalize": "en",
+            "explain": "cause great loss 表示“造成巨大损失”，用名词 loss。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "They got ____ (lose) in the forest and had to ask for help. 他们在森林里迷路了，只好求助。",
+            "answer": "lost",
+            "accept": [
+              "lost"
+            ],
+            "normalize": "en",
+            "explain": "get lost 表示“迷路”，用形容词 lost。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i34",
+        "title": "serve → service / servant",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "serve v. 服务；招待；端上；服役",
+          "service n. 服务；服务行业",
+          "servant n. 仆人；公务员",
+          "serve as 充当"
+        ],
+        "note": "serve 去 e 加 -ice 变 service；表示人用 servant。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The restaurant is famous for its good ____ (serve). 这家餐厅以优质服务闻名。",
+            "answer": "service",
+            "accept": [
+              "service"
+            ],
+            "normalize": "en",
+            "explain": "its good 后接名词 service。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "The old ____ (serve) had worked in the house for thirty years. 这位老仆人在这个家里工作了三十年。",
+            "answer": "servant",
+            "accept": [
+              "servant"
+            ],
+            "normalize": "en",
+            "explain": "表示人，用名词 servant。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i35",
+        "title": "act → action / active",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "act v. 行动；表演；扮演",
+          "action n. 行动；行为",
+          "active adj. 积极的；活跃的",
+          "activity n. 活动；actively adv. 积极地"
+        ],
+        "note": "act 加 -ion 变 action；加 -ive 变 active。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "We must take ____ (act) to protect the environment. 我们必须采取行动保护环境。",
+            "answer": "action",
+            "accept": [
+              "action"
+            ],
+            "normalize": "en",
+            "explain": "take action 为固定搭配，用名词 action。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "She is an ____ (act) member of the school club. 她是学校社团的积极分子。",
+            "answer": "active",
+            "accept": [
+              "active"
+            ],
+            "normalize": "en",
+            "explain": "修饰 member，用形容词 active。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i36",
+        "title": "attract → attractive / attraction",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "attract v. 吸引；引起",
+          "attraction n. 吸引；有吸引力的事物",
+          "attractive adj. 有吸引力的；迷人的",
+          "attractively adv. 迷人地"
+        ],
+        "note": "attract 加 -ion 变 attraction；加 -ive 变 attractive。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The Great Wall is a major tourist ____ (attract) in China. 长城是中国主要的旅游景点。",
+            "answer": "attraction",
+            "accept": [
+              "attraction"
+            ],
+            "normalize": "en",
+            "explain": "tourist attraction 表示“旅游景点”，用名词 attraction。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "The shop offers ____ (attract) prices during the holiday. 假期期间这家商店提供诱人的价格。",
+            "answer": "attractive",
+            "accept": [
+              "attractive"
+            ],
+            "normalize": "en",
+            "explain": "修饰 prices，用形容词 attractive。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i37",
+        "title": "create → creative / creation",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "create v. 创造；创作；造成",
+          "creation n. 创造；作品",
+          "creative adj. 有创造力的；创造性的",
+          "creator n. 创造者"
+        ],
+        "note": "create 去 e 加 -ion 变 creation；加 -ive 变 creative。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The artist's latest ____ (create) was shown in the museum. 这位艺术家的最新作品在博物馆展出。",
+            "answer": "creation",
+            "accept": [
+              "creation"
+            ],
+            "normalize": "en",
+            "explain": "latest 后接名词 creation。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "Children need time and space to develop their ____ (create) abilities. 孩子们需要时间和空间来发展创造力。",
+            "answer": "creative",
+            "accept": [
+              "creative"
+            ],
+            "normalize": "en",
+            "explain": "修饰 abilities，用形容词 creative。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i38",
+        "title": "depend → dependent / dependence",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "depend v. 依靠；依赖；取决于",
+          "dependent adj. 依赖的；依靠的",
+          "dependence n. 依赖；依靠",
+          "independent adj. 独立的；independence n. 独立"
+        ],
+        "note": "depend 加 -ent 变 dependent，加 -ence 变 dependence；否定前缀 in-。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "Children are ____ (depend) on their parents for food and shelter. 孩子们依赖父母提供食物和住所。",
+            "answer": "dependent",
+            "accept": [
+              "dependent"
+            ],
+            "normalize": "en",
+            "explain": "be dependent on 表示“依赖”，用形容词 dependent。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "The country is trying to reduce its ____ (depend) on foreign oil. 这个国家正努力减少对外国石油的依赖。",
+            "answer": "dependence",
+            "accept": [
+              "dependence"
+            ],
+            "normalize": "en",
+            "explain": "its 后接名词 dependence。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i39",
+        "title": "determine → determined / determination",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "determine v. 决定；确定；下决心",
+          "determined adj. 坚决的；有决心的",
+          "determination n. 决心；坚定",
+          "be determined to do sth. 决心做某事"
+        ],
+        "note": "determine 去 e 加 -ation 变 determination；determined 作形容词。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "She has the ____ (determine) to finish the race. 她有完成比赛的决心。",
+            "answer": "determination",
+            "accept": [
+              "determination"
+            ],
+            "normalize": "en",
+            "explain": "the 后接名词 determination。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "He is ____ (determine) to improve his English this year. 他决心今年提高英语水平。",
+            "answer": "determined",
+            "accept": [
+              "determined"
+            ],
+            "normalize": "en",
+            "explain": "be determined to do sth. 表示“决心做某事”，用形容词 determined。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i40",
+        "title": "kind → kindness / kindly",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "kind adj. 友善的；仁慈的 n. 种类",
+          "kindness n. 善良；好意",
+          "kindly adv. 友善地；好心地",
+          "It is kind of sb. to do sth."
+        ],
+        "note": "kind 加 -ness 变 kindness；加 -ly 变 kindly。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "I will never forget your ____ (kind). 我永远不会忘记你的好意。",
+            "answer": "kindness",
+            "accept": [
+              "kindness"
+            ],
+            "normalize": "en",
+            "explain": "your 后接名词 kindness。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "The old man ____ (kind) showed us the way to the station. 那位老人好心地给我们指了去车站的路。",
+            "answer": "kindly",
+            "accept": [
+              "kindly"
+            ],
+            "normalize": "en",
+            "explain": "修饰 showed，用副词 kindly。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i41",
+        "title": "safe → safety / safely",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "safe adj. 安全的；平安的",
+          "safety n. 安全；安全措施",
+          "safely adv. 安全地；平安地",
+          "unsafe adj. 不安全的"
+        ],
+        "note": "safe 去 e 加 -ty 变 safety；副词直接加 -ly。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The children were led to ____ (safe) before the storm arrived. 暴风雨来临前，孩子们被带到了安全的地方。",
+            "answer": "safety",
+            "accept": [
+              "safety"
+            ],
+            "normalize": "en",
+            "explain": "lead sb. to safety 表示“把某人带到安全处”，用名词 safety。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "The plane landed ____ (safe) despite the heavy rain. 尽管下着大雨，飞机还是安全着陆了。",
+            "answer": "safely",
+            "accept": [
+              "safely"
+            ],
+            "normalize": "en",
+            "explain": "修饰 landed，用副词 safely。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i42",
+        "title": "strong → strength / strengthen",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "strong adj. 强壮的；坚强的；强烈的",
+          "strength n. 力量；优势",
+          "strengthen v. 加强；增强",
+          "strongly adv. 强烈地；坚强地"
+        ],
+        "note": "strong 与名词 strength、动词 strengthen 拼写变化较大，需整体记忆。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The team is known for its ____ (strong). 这支队伍以力量著称。",
+            "answer": "strength",
+            "accept": [
+              "strength"
+            ],
+            "normalize": "en",
+            "explain": "its 后接名词 strength。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "Regular exercise can ____ (strong) your muscles. 经常锻炼能增强你的肌肉。",
+            "answer": "strengthen",
+            "accept": [
+              "strengthen"
+            ],
+            "normalize": "en",
+            "explain": "can 后接动词原形 strengthen。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i43",
+        "title": "deep → depth / deepen",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "deep adj. 深的；深刻的 adv. 深深地",
+          "depth n. 深度；深处",
+          "deepen v. 加深；深化",
+          "deeply adv. 深深地；深刻地"
+        ],
+        "note": "deep 加 -th 变 depth；加 -en 变动词 deepen。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The ____ (deep) of the lake is about twenty meters. 这个湖的深度约为二十米。",
+            "answer": "depth",
+            "accept": [
+              "depth"
+            ],
+            "normalize": "en",
+            "explain": "the 后接名词 depth。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "The two countries hope to ____ (deep) their cooperation. 两国希望深化合作。",
+            "answer": "deepen",
+            "accept": [
+              "deepen"
+            ],
+            "normalize": "en",
+            "explain": "hope to 后接动词原形 deepen。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i44",
+        "title": "high → height / highly",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "high adj. 高的 adv. 高高地",
+          "height n. 高度；身高",
+          "highly adv. 高度地；非常",
+          "high 常用作具体高度；highly 多表示程度"
+        ],
+        "note": "high 与 height 拼写变化较大；highly 常表示抽象程度。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The ____ (high) of the building is over 200 meters. 这座建筑的高度超过200米。",
+            "answer": "height",
+            "accept": [
+              "height"
+            ],
+            "normalize": "en",
+            "explain": "the 后接名词 height。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "The teacher spoke ____ (high) of his progress. 老师高度评价了他的进步。",
+            "answer": "highly",
+            "accept": [
+              "highly"
+            ],
+            "normalize": "en",
+            "explain": "speak highly of 表示“高度评价”，用副词 highly。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i45",
+        "title": "important → importance / importantly",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "important adj. 重要的",
+          "importance n. 重要性",
+          "importantly adv. 重要地；重要的是",
+          "be of importance = be important"
+        ],
+        "note": "important 去 t 加 -ce 变 importance；more importantly 常作插入语。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The ____ (important) of teamwork cannot be overstated. 团队合作的重要性怎么强调都不为过。",
+            "answer": "importance",
+            "accept": [
+              "importance"
+            ],
+            "normalize": "en",
+            "explain": "the 后接名词 importance。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "More ____ (important), we must keep calm in an emergency. 更重要的是，在紧急情况下我们必须保持冷静。",
+            "answer": "importantly",
+            "accept": [
+              "importantly"
+            ],
+            "normalize": "en",
+            "explain": "more importantly 作插入语，用副词 importantly。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i46",
+        "title": "different → difference / differently",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "different adj. 不同的；有差异的",
+          "difference n. 不同；差异",
+          "differently adv. 不同地",
+          "be different from 与……不同；make a difference 产生影响"
+        ],
+        "note": "different 去 t 加 -ce 变 difference；副词 differently。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "There is a big ____ (different) between the two pictures. 两幅图之间有很大差异。",
+            "answer": "difference",
+            "accept": [
+              "difference"
+            ],
+            "normalize": "en",
+            "explain": "a big 后接名词 difference。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "The two students answered the question ____ (different). 两名学生对这个问题的回答不同。",
+            "answer": "differently",
+            "accept": [
+              "differently"
+            ],
+            "normalize": "en",
+            "explain": "修饰 answered，用副词 differently。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i47",
+        "title": "able → ability / disabled",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "able adj. 能够的；有能力的",
+          "ability n. 能力；才能",
+          "disabled adj. 有残疾的；disabled people 残疾人",
+          "be able to do sth. 能够做某事"
+        ],
+        "note": "able 去 le 加 -ity 变 ability；否定形式 unable；disabled 表示“有残疾的”。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "She has the ____ (able) to solve the problem on her own. 她有能力独自解决这个问题。",
+            "answer": "ability",
+            "accept": [
+              "ability"
+            ],
+            "normalize": "en",
+            "explain": "the 后接名词 ability。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "The new library offers better services for ____ (able) readers. 新图书馆为残疾读者提供更好的服务。",
+            "answer": "disabled",
+            "accept": [
+              "disabled"
+            ],
+            "normalize": "en",
+            "explain": "修饰 readers，用形容词 disabled。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i48",
+        "title": "free → freedom / freely",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "free adj. 自由的；免费的；空闲的",
+          "freedom n. 自由",
+          "freely adv. 自由地；坦率地",
+          "free of charge 免费"
+        ],
+        "note": "free 加 -dom 变 freedom；副词直接加 -ly。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "People fought for their ____ (free) for many years. 人们为自由奋斗了多年。",
+            "answer": "freedom",
+            "accept": [
+              "freedom"
+            ],
+            "normalize": "en",
+            "explain": "their 后接名词 freedom。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "You can express your ideas ____ (free) in the discussion. 你可以在讨论中自由表达自己的想法。",
+            "answer": "freely",
+            "accept": [
+              "freely"
+            ],
+            "normalize": "en",
+            "explain": "修饰 express，用副词 freely。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i49",
+        "title": "wise → wisdom / wisely",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "wise adj. 明智的；充满智慧的",
+          "wisdom n. 智慧；明智",
+          "wisely adv. 明智地",
+          "It is wise of sb. to do sth."
+        ],
+        "note": "wise 去 e 加 -dom 变 wisdom；副词去 e 加 -ly 变 wisely。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The old man is admired for his ____ (wise). 这位老人因智慧而受到敬重。",
+            "answer": "wisdom",
+            "accept": [
+              "wisdom"
+            ],
+            "normalize": "en",
+            "explain": "his 后接名词 wisdom。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "She ____ (wise) refused the offer. 她明智地拒绝了这个提议。",
+            "answer": "wisely",
+            "accept": [
+              "wisely"
+            ],
+            "normalize": "en",
+            "explain": "修饰 refused，用副词 wisely。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i50",
+        "title": "bad → worse / worst",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "bad adj. 坏的；严重的",
+          "badly adv. 糟糕地；严重地；非常",
+          "worse 是比较级，worst 是最高级",
+          "badly 的比较级和最高级也是 worse / worst"
+        ],
+        "note": "bad / badly 的比较级是 worse，最高级是 worst，属于不规则变化。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The traffic was ____ (bad) than we had expected. 交通比我们预想的更糟。",
+            "answer": "worse",
+            "accept": [
+              "worse"
+            ],
+            "normalize": "en",
+            "explain": "than 提示比较级；bad 的比较级是 worse。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "That was the ____ (bad) meal I have ever had. 那是我吃过的最糟糕的一顿饭。",
+            "answer": "worst",
+            "accept": [
+              "worst"
+            ],
+            "normalize": "en",
+            "explain": "the + 最高级，bad 的最高级是 worst。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i51",
+        "title": "far → farther / further / farthest / furthest",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "far adj. 远的 adv. 远地",
+          "farther / further 是比较级；farthest / furthest 是最高级",
+          "farther 多指具体距离；further 还可表示“进一步”",
+          "further study 进一步学习；further information 更多信息"
+        ],
+        "note": "表示距离时 farther 与 further 常可互换；表示“进一步”时通常用 further。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "The new library is ____ (far) from the city center than the old one. 新图书馆比旧图书馆离市中心更远。",
+            "answer": "farther",
+            "accept": [
+              "farther",
+              "further"
+            ],
+            "normalize": "en",
+            "explain": "than 提示比较级，表示距离可用 farther，也可用 further。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "This is the ____ (far) village I have ever visited. 这是我访问过的最远的村庄。",
+            "answer": "farthest",
+            "accept": [
+              "farthest",
+              "furthest"
+            ],
+            "normalize": "en",
+            "explain": "the + 最高级，表示距离可用 farthest 或 furthest。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i52",
+        "title": "little → less / least",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "little adj. 小的；少的 adv. 很少",
+          "less 是比较级，least 是最高级",
+          "less water 更少的水；at least 至少",
+          "little 修饰不可数名词；few 修饰可数名词"
+        ],
+        "note": "little（不可数）→ less → least；few（可数）→ fewer → fewest，两组不要混淆。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "There is ____ (little) water in this bottle than in that one. 这个瓶里的水比那个瓶里的少。",
+            "answer": "less",
+            "accept": [
+              "less"
+            ],
+            "normalize": "en",
+            "explain": "than 提示比较级；little 的比较级是 less。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "This is the ____ (little) expensive coat in the shop. 这是店里最便宜的外套。",
+            "answer": "least",
+            "accept": [
+              "least"
+            ],
+            "normalize": "en",
+            "explain": "the + 最高级，little 的最高级是 least。",
+            "label": "词形转换"
+          }
+        ]
+      },
+      {
+        "id": "enx-u05-i53",
+        "title": "many / much → more / most",
+        "tags": [
+          "词形转换"
+        ],
+        "study": [
+          "many 修饰可数名词复数；much 修饰不可数名词",
+          "more 是比较级，most 是最高级",
+          "more than 多于；most of 大多数"
+        ],
+        "note": "many / much 比较级和最高级同形：more / most。",
+        "source": "高考英语语法填空高频词形转换（参考公开教辅，重新组织）",
+        "quizzes": [
+          {
+            "kind": "fixed",
+            "prompt": "There are ____ (many) people in the park today than yesterday. 今天公园里的人比昨天多。",
+            "answer": "more",
+            "accept": [
+              "more"
+            ],
+            "normalize": "en",
+            "explain": "than 提示比较级；many 的比较级是 more。",
+            "label": "词形转换"
+          },
+          {
+            "kind": "fixed",
+            "prompt": "She has the ____ (many) books in our class. 她是我们班书最多的人。",
+            "answer": "most",
+            "accept": [
+              "most"
+            ],
+            "normalize": "en",
+            "explain": "the + 最高级，many 的最高级是 most。",
+            "label": "词形转换"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "高考英语语法填空高频词形转换",
+      "url": "https://www.jinchutou.com/shtml/b7033837162ed6067245ec0d6e051ace.html",
+      "note": "参考高频词形变化，例句与题干重新组织；拼写按常见词典核对"
+    }
+  ]
+}

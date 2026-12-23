@@ -1,0 +1,233 @@
+{
+  "updatedAt": "2026-12-21",
+  "sources": [
+    {
+      "name": "陕西学业水平考试实施办法：选择考范围为必修+选择性必修",
+      "url": "https://jyt.shaanxi.gov.cn/gk/zc/gfxwj_20255/gfxwj_20254/202301/t20230103_3416214.html"
+    },
+    {
+      "name": "教育部教育考试院·2026年语文全国卷创新试题及解析（含指定与开放默写）",
+      "url": "https://www.eol.cn/news/yaowen/202606/t20260607_2742022_9.shtml"
+    },
+    {
+      "name": "教育部教育考试院·2026高考语文全国卷创新试题分析",
+      "url": "https://www.eol.cn/kaoshi/gaokao/gkzx/202606/t20260607_2742041.shtml"
+    },
+    {
+      "name": "教育部：高考依据课程标准命题，不机械刷题",
+      "url": "http://www.moe.gov.cn/jyb_xxgk/xxgk_jyta/jyta_zgs/202209/t20220923_664071.html"
+    },
+    {
+      "name": "陕西省教育科学研究院·2025修订课程标准解读索引",
+      "url": "http://jky.sneducloud.com/webArticleAction/toNewsListPage.jhtml?page=1&webArticle.type=lm0404"
+    },
+    {
+      "name": "2026年高考英语全国卷试题评析（教育考试院评析转载）",
+      "url": "https://www.sdjyxww.com/html/article_67244.html"
+    },
+    {
+      "name": "Cognitive and Educational Psychology·学习策略综述（practice testing / distributed practice）",
+      "url": "https://www.psychologicalscience.org/publications/journals/pspi/learning-techniques.html"
+    },
+    {
+      "name": "Australian Education Research Organisation·Vary practice 教学实践指南",
+      "url": "https://www.edresearch.edu.au/sites/default/files/2024-11/AERO-practice-guide-vary-practice-aa.pdf"
+    },
+    {
+      "name": "陕西教育·教学：2025陕西语数英使用全国Ⅱ卷（新闻/教师采访）",
+      "url": "http://www.sxjybk.com/2025/1223/127772.html"
+    },
+    {
+      "name": "陕西教育·教学：2026陕西高考语文试题点评",
+      "url": "http://www.sxjybk.com/2026/0607/136166.html"
+    },
+    {
+      "name": "高考语文2025、2026情境默写题例汇编（第三方，仅作对照）",
+      "url": "https://m.sohu.com/a/1082237459_120886047/"
+    }
+  ],
+  "subjects": {
+    "chinese": {
+      "title": "语文 · 情境默写与易错字",
+      "tagline": "先练近年题目和开放题示例，再拓展教材经典句；卡片标注题型，不把示例当押题。",
+      "primaryLabel": "主 · 近年题目指定点 / 示例",
+      "primaryDesc": "含真题指定篇目，也含开放作答的参考示例；开放题还需积累课内外素材。",
+      "secondaryLabel": "次 · 教材拓展与错字辨析",
+      "secondaryDesc": "含理解性默写练习和常见课内句段，用于拓展回忆与字形辨析。", 
+      "extraClozeLevel": "secondary",
+      "primaryLines": {
+        "chibifu": ["余音袅袅，不绝如缕。"],
+        "linanchunyu": ["矮纸斜行闲作草，晴窗细乳戏分茶。"],
+        "quanxue": ["骐骥一跃，不能十步；驽马十驾，功在不舍。"],
+        "pipaxing": ["五陵年少争缠头，一曲红绡不知数。"]
+      },
+      "secondaryLines": {
+        "shishuo": ["是故弟子不必不如师，师不必贤于弟子"],
+        "qiqiaoxian": ["两情若是久长时，又岂在朝朝暮暮。"],
+        "wanghaichao": ["烟柳画桥，风帘翠幕，参差十万人家。"],
+        "shufen": ["楼船夜雪瓜洲渡，铁马秋风大散关。"],
+        "guiqulaixici": ["舟遥遥以轻飏，风飘飘而吹衣。"],
+        "sumuzhe": ["水面清圆，一一风荷举。"],
+        "chibifu": [
+          "寄蜉蝣于天地，渺沧海之一粟。",
+          "哀吾生之须臾，羡长江之无穷。",
+          "惟江上之清风，与山间之明月。"
+        ],
+        "shishuo": ["是故无贵无贱，无长无少，道之所存，师之所存也。"],
+        "epenggongfu": ["后人哀之而不鉴之，亦使后人而复哀后人也。"],
+        "liuguolun": ["以地事秦，犹抱薪救火，薪不尽，火不灭。"],
+        "jiantaishisi": ["怨不在大，可畏惟人；载舟覆舟，所宜深慎。"],
+        "chenqingbiao": ["臣无祖母，无以至今日；祖母无臣，无以终余年。"],
+        "guiqulaixici": ["悟已往之不谏，知来者之可追。"],
+        "denggao": ["无边落木萧萧下，不尽长江滚滚来。"],
+        "jinse": ["沧海月明珠有泪，蓝田日暖玉生烟。"],
+        "yumeiren": ["问君能有几多愁？恰似一江春水向东流。"],
+        "niannujiao-chibi": ["乱石穿空，惊涛拍岸，卷起千堆雪。"],
+        "yongyule": ["想当年，金戈铁马，气吞万里如虎。"],
+        "qingyu-an": ["众里寻他千百度，蓦然回首，那人却在，灯火阑珊处。"],
+        "shengshenman": ["寻寻觅觅，冷冷清清，凄凄惨惨戚戚。"],
+        "lisao": ["亦余心之所善兮，虽九死其犹未悔。"],
+        "duange": ["月明星稀，乌鹊南飞。绕树三匝，何枝可依？"],
+        "linanchunyu": ["小楼一夜听春雨，深巷明朝卖杏花。"],
+        "jiangjinjiu": ["天生我材必有用，千金散尽还复来。"],
+        "shudaonan": ["蜀道之难，难于上青天。"]
+      },
+      "errorChars": {
+        "shishuo": ["贤"],
+        "qiqiaoxian": ["久", "岂", "暮"],
+        "chibifu": ["蜉蝣", "沧海", "须臾", "袅", "缕"],
+        "linanchunyu": ["矮", "斜", "乳", "霁"],
+        "wanghaichao": ["帘", "幕", "参差"],
+        "shufen": ["洲", "渡", "散"],
+        "guiqulaixici": ["飏", "飘", "熹"],
+        "quanxue": ["骐", "骥", "驽"],
+        "pipaxing": ["绡", "篦"],
+        "sumuzhe": ["清", "圆", "溽"],
+        "jiantaishisi": ["浚", "德"],
+        "epenggongfu": ["鉴", "锱铢"],
+        "liuguolun": ["赂", "薪"],
+        "chenqingbiao": ["夙", "闵", "祚", "茕"],
+        "denggao": ["萧", "鬓"],
+        "jinse": ["沧", "惘"],
+        "yumeiren": ["砌", "愁"],
+        "niannujiao-chibi": ["樯橹", "酹"],
+        "yongyule": ["胥", "佛狸"],
+        "qingyu-an": ["阑珊"],
+        "shengshenman": ["戚"],
+        "lisao": ["善", "犹"],
+        "duange": ["乌鹊", "匝"],
+        "jiangjinjiu": ["樽"]
+      },
+      "recentExam": [
+        {"year": "2026", "paper": "全国Ⅰ（跨卷参考）", "textId": "wanghaichao", "title": "望海潮", "examKind": "指定篇目·非陕西所用卷", "line": "烟柳画桥，风帘翠幕，参差十万人家。", "display": "烟柳画桥，风帘翠幕", "errorChars": ["帘", "幕"]},
+        {"year": "2026", "paper": "全国Ⅰ（跨卷参考）", "textId": "shufen", "title": "书愤", "examKind": "指定篇目·非陕西所用卷", "line": "楼船夜雪瓜洲渡，铁马秋风大散关。", "display": "楼船夜雪瓜洲渡，铁马秋风大散关", "errorChars": ["洲", "渡"]},
+        {"year": "2026", "paper": "全国Ⅰ（跨卷参考）", "textId": "guiqulaixici", "title": "归去来兮辞", "examKind": "开放题参考示例·非陕西所用卷", "line": "舟遥遥以轻飏，风飘飘而吹衣。", "display": "舟遥遥以轻飏，风飘飘而吹衣", "errorChars": ["飏", "飘"]},
+        {"year": "2026", "paper": "全国Ⅱ（陕西使用）", "textId": "quanxue", "title": "劝学", "examKind": "指定篇目", "line": "骐骥一跃，不能十步；驽马十驾，功在不舍。", "display": "骐骥一跃，不能十步", "errorChars": ["骐", "骥", "驽"]},
+        {"year": "2026", "paper": "全国Ⅱ（陕西使用）", "textId": "pipaxing", "title": "琵琶行", "examKind": "指定篇目", "line": "五陵年少争缠头，一曲红绡不知数。", "display": "五陵年少争缠头，一曲红绡不知数", "errorChars": ["绡"]},
+        {"year": "2026", "paper": "全国Ⅱ（陕西使用）", "textId": "yongyule", "title": "永遇乐·京口北固亭怀古", "examKind": "开放题参考示例", "line": "想当年，金戈铁马，气吞万里如虎。", "display": "金戈铁马，气吞万里如虎", "errorChars": ["戈", "吞"]},
+        {"year": "2025", "paper": "全国Ⅰ（跨卷参考）", "textId": "shishuo", "title": "师说", "examKind": "指定篇目·非陕西所用卷", "line": "是故弟子不必不如师，师不必贤于弟子",  "display": "（是故）弟子不必不如师，师不必贤于弟子", "errorChars": ["贤"]},
+        {"year": "2025", "paper": "全国Ⅰ（跨卷参考）", "textId": "qiqiaoxian", "title": "鹊桥仙", "examKind": "指定篇目·非陕西所用卷", "line": "两情若是久长时，又岂在朝朝暮暮。", "display": "两情若是久长时，又岂在朝朝暮暮", "errorChars": ["久", "岂", "暮"]},
+        {"year": "2025", "paper": "全国Ⅰ（跨卷参考）", "textId": "sumuzhe", "title": "苏幕遮", "examKind": "开放题参考示例·非陕西所用卷", "line": "水面清圆，一一风荷举。", "display": "水面清圆，一一风荷举", "errorChars": ["清", "圆"]},
+        {"year": "2025", "paper": "全国Ⅱ（陕西使用）", "textId": "chibifu", "title": "赤壁赋", "examKind": "指定篇目", "line": "余音袅袅，不绝如缕。", "display": "余音袅袅，不绝如缕", "errorChars": ["袅", "缕"]},
+        {"year": "2025", "paper": "全国Ⅱ（陕西使用）", "textId": "linanchunyu", "title": "临安春雨初霁", "examKind": "指定篇目", "line": "矮纸斜行闲作草，晴窗细乳戏分茶。", "display": "矮纸斜行闲作草，晴窗细乳戏分茶", "errorChars": ["矮", "斜", "乳"]},
+        {"year": "2025", "paper": "全国Ⅱ（陕西使用）", "textId": "open-question", "title": "情境图文开放默写", "examKind": "开放作答·课内外均可", "line": "图文提示可从课内外积累中选择符合情境的名句。", "display": "评分看是否符合情境，不等于唯一篇目清单", "errorChars": []}
+      ],
+      "notes": [
+        "主组包含2025—2026全国卷的指定篇目及开放题参考示例；开放题可有不同答案，不表示这些示例均为指定考查。",
+        "主次是本应用的复习顺序，不是考试预测；请结合教材、当年要求和课内外名句积累。"
+      ]
+    },
+    "english": {
+      "title": "英语 · 语境与词形回忆",
+      "tagline": "不按词表平均刷：把词形、句法、搭配放回短语境，再回到原专项巩固。",
+      "primaryLabel": "主 · 语法与词形练习",
+      "primaryDesc": "词形转换与句法短题，练语境判断；这是复习安排，不代表特定考频预测。",
+      "secondaryLabel": "次 · 动词与搭配辨析",
+      "secondaryDesc": "用小语境区分不规则动词和易混搭配，错后查看原因再重试。", 
+      "primary": {"units": ["enx-u05", "enx-u03"]},
+      "secondary": {"units": ["enx-u01", "enx-u02"]},
+      "notes": [
+        "教育部考试院 2026 年英语试题评析可用于观察阅读、语言运用与写作的任务类型；下列专项是记忆巩固练习，不是官方考点频次统计。",
+        "词形、句法、动词形式与搭配都结合语境回忆；答案反馈解释为什么，而非只核对拼写。"
+      ]
+    },
+    "chemistry": {
+      "title": "化学 · 条件与反应关系",
+      "tagline": "用短情境回忆条件、现象和反应方向；完整方程式仍回到方程式默写练习。",
+      "primaryLabel": "主 · 核心关系辨析",
+      "primaryDesc": "离子、氧化还原、电化学、有机和平衡；练习是复习顺序，不代表官方频率预测。",
+      "secondaryLabel": "次 · 结构与计算回顾",
+      "secondaryDesc": "物质的量、周期律、热化学、结构/晶体及有机合成，重在说清条件与理由。", 
+      "primary": {"items": [
+        "chem-u01-i03", "chem-u01-i04",
+        "chem-u02-i01", "chem-u02-i02", "chem-u02-i04",
+        "chem-u03-i02", "chem-u03-i03", "chem-u03-i05", "chem-u03-i06",
+        "chem-u05-i04",
+        "chem-u07-i02", "chem-u07-i03", "chem-u07-i04",
+        "chem-u09-i04", "chem-u09-i05",
+        "chem-u12-i04", "chem-u12-i05", "chem-u12-i06",
+        "chem-u13-i04", "chem-u13-i05",
+        "chem-u14-i01", "chem-u14-i03", "chem-u14-i04",
+        "chem-u17-i04", "chem-u17-i05", "chem-u17-i06", "chem-u17-i07",
+        "chem-u18-i01", "chem-u18-i03"
+      ]},
+      "secondary": {"items": [
+        "chem-u04-i03", "chem-u04-i06",
+        "chem-u06-i02", "chem-u06-i04",
+        "chem-u08-i04", "chem-u08-i05",
+        "chem-u09-i02", "chem-u09-i03",
+        "chem-u10-i02", "chem-u10-i05",
+        "chem-u11-i02", "chem-u11-i03", "chem-u11-i05",
+        "chem-u13-i01", "chem-u13-i02", "chem-u13-i06",
+        "chem-u14-i05",
+        "chem-u15-i02", "chem-u15-i04",
+        "chem-u16-i02", "chem-u16-i03", "chem-u16-i05", "chem-u16-i06",
+        "chem-u18-i04", "chem-u18-i05", "chem-u18-i06"
+      ]},
+      "notes": [
+        "按教材概念关系编排复习卡；公开教辅侧重题型整理，并不构成陕西考试频率统计。",
+        "化学方程式和电极反应式仍需在实际题目中完整书写；短空卡只训练概念、条件和反应方向。"
+      ]
+    },
+    "biology": {
+      "title": "生物学 · 结构、过程与变量",
+      "tagline": "用对比和条件提示主动回忆，再解释为什么；特别区分过程中的相似概念。",
+      "primaryLabel": "主 · 核心过程辨析",
+      "primaryDesc": "细胞、代谢、遗传、稳态与生态概念；优先练条件、位置和因果关系，不作考频承诺。",
+      "secondaryLabel": "次 · 图表与概念回顾",
+      "secondaryDesc": "补充种群、群落、稳态等模型中的易混条件；结合教材理解图表与变量。", 
+      "primary": {"items": [
+        "bio-u01-i03", "bio-u01-i04", "bio-u01-i05", "bio-u01-i06", "bio-u01-i07",
+        "bio-u02-i02", "bio-u02-i05", "bio-u02-i06", "bio-u02-i07",
+        "bio-u03-i02", "bio-u03-i04", "bio-u03-i05",
+        "bio-u04-i03", "bio-u04-i04", "bio-u04-i05",
+        "bio-u05-i01", "bio-u05-i03", "bio-u05-i05", "bio-u05-i06",
+        "bio-u06-i01", "bio-u06-i02", "bio-u06-i03",
+        "bio-u07-i01", "bio-u07-i03", "bio-u07-i05", "bio-u07-i06",
+        "bio-u09-i04", "bio-u09-i05", "bio-u09-i06",
+        "bio-u10-i02", "bio-u10-i03", "bio-u10-i07",
+        "bio-u12-i03", "bio-u12-i05",
+        "bio-u14-i03", "bio-u14-i04",
+        "bio-u15-i01", "bio-u15-i02", "bio-u15-i03"
+      ]},
+      "secondary": {"items": [
+        "bio-u01-i02", "bio-u01-i08",
+        "bio-u02-i03", "bio-u02-i04",
+        "bio-u03-i03", "bio-u03-i06", "bio-u03-i07",
+        "bio-u04-i02", "bio-u04-i06",
+        "bio-u05-i02",
+        "bio-u08-i01", "bio-u08-i02", "bio-u08-i03", "bio-u08-i04",
+        "bio-u09-i01", "bio-u09-i02",
+        "bio-u10-i04", "bio-u10-i06", "bio-u10-i08",
+        "bio-u11-i02", "bio-u11-i03",
+        "bio-u13-i01", "bio-u13-i02", "bio-u13-i03", "bio-u13-i05",
+        "bio-u14-i02", "bio-u14-i07",
+        "bio-u15-i04", "bio-u15-i05"
+      ]},
+      "notes": [
+        "选择性考试依陕西实施办法覆盖必修与选择性必修；卡片按教材知识关系整理，不代表省考试院的知识点权重。",
+        "练习刻意对照容易混淆的条件、位置和变量；作答后用解释卡再回忆，图表题仍需回到教材和实际练习。"
+      ]
+    }
+  }
+}

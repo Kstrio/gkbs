@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="GKBS open book">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4a97ff"/>
+      <stop offset="1" stop-color="#102b5b"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eaf4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#bg)"/>
+  <rect x="2" y="2" width="124" height="124" rx="28" fill="none" stroke="#d5efff" stroke-opacity=".44" stroke-width="2"/>
+  <path d="M24 47 43 42c9-2 16 0 21 5v38c-5-4-12-6-21-4l-19 5V47Z" fill="url(#page)" stroke="#b7d7f7" stroke-width="2" stroke-linejoin="round"/>
+  <path d="m104 47-19-5c-9-2-16 0-21 5v38c5-4 12-6 21-4l19 5V47Z" fill="#fff" stroke="#b7d7f7" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M64 47v38" stroke="#3472c1" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="m33 57 14-3m-14 11 14-3m-14 11 14-3m34-13 14 3m-14 8 14 3m-14 8 14 3" stroke="#5b86bd" stroke-opacity=".78" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M91 25h11v24l-5.5-4.2L91 49V25Z" fill="#46dce8"/>
+  <circle cx="106" cy="26" r="3.5" fill="#f5c466"/>
+</svg>

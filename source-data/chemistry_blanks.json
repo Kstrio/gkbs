@@ -1,0 +1,399 @@
+{
+  "items": {
+    "chem-u01-i01": [
+      {"prompt": "分散质粒子直径在1～100 nm之间的分散系叫作____。", "answer": "胶体", "accept": ["胶体"], "normalize": "zh", "explain": "按分散质粒子直径把分散系分为溶液、胶体、浊液，胶体的分散质粒子直径在1～100 nm之间。", "source": "人教版化学必修第一册 第一章第一节"},
+      {"prompt": "用一束光照射胶体，从侧面观察到一条光亮的“通路”，这种现象叫作____。", "answer": "丁达尔效应", "accept": ["丁达尔效应", "丁达尔现象"], "normalize": "zh", "explain": "胶体粒子对光发生散射，从侧面可见光亮通路；溶液没有丁达尔效应。", "source": "人教版化学必修第一册 第一章第一节"}
+    ],
+    "chem-u01-i02": [
+      {"prompt": "在水溶液中或熔融状态下能导电的化合物叫作____。", "answer": "电解质", "accept": ["电解质"], "normalize": "zh", "explain": "电解质是化合物，本身在水溶液中或熔融状态下能电离出自由移动的离子。", "source": "人教版化学必修第一册 第一章第二节"},
+      {"prompt": "CO2、NH3的水溶液能导电，但CO2、NH3本身属于____。", "answer": "非电解质", "accept": ["非电解质"], "normalize": "zh", "explain": "CO2、NH3溶于水后先生成H2CO3、NH3·H2O，溶液导电是这些物质电离所致，CO2、NH3本身不电离。", "source": "人教版化学必修第一册 第一章第二节"}
+    ],
+    "chem-u01-i03": [
+      {"prompt": "书写离子方程式时，强酸、强碱和可溶性盐要拆写成____。", "answer": "离子形式", "accept": ["离子形式", "离子"], "normalize": "zh", "explain": "强酸、强碱和可溶性盐在溶液中完全电离，应写成离子符号；弱电解质、难溶物、气体等写化学式。", "source": "人教版化学必修第一册 第一章第二节"},
+      {"prompt": "书写离子方程式时，浓硫酸应写成____（填“离子”或“化学式”）。", "answer": "化学式", "accept": ["化学式"], "normalize": "zh", "explain": "浓硫酸中硫酸主要以H2SO4分子形式存在，书写离子方程式时不能拆成H+和SO4^2-。", "source": "人教版化学必修第一册 第一章第二节"}
+    ],
+    "chem-u01-i04": [
+      {"prompt": "HCO3-与OH-反应生成CO3^2-和____。", "answer": "H2O", "accept": ["H2O"], "normalize": "chem", "explain": "HCO3-是弱酸的酸式酸根，与OH-反应生成CO3^2-和H2O：HCO3-+OH-=CO3^2-+H2O。", "source": "人教版化学必修第一册 第一章第二节"}
+    ],
+    "chem-u01-i05": [
+      {"prompt": "既能与酸反应生成盐和水，又能与碱反应生成盐和水的氧化物叫作____。", "answer": "两性氧化物", "accept": ["两性氧化物"], "normalize": "zh", "explain": "Al2O3是典型的两性氧化物：Al2O3+6HCl=2AlCl3+3H2O，Al2O3+2NaOH+3H2O=2Na[Al(OH)4]。", "source": "人教版化学必修第一册 第一章第一节"}
+    ],
+    "chem-u01-i06": [
+      {"prompt": "复分解反应发生的条件是生成沉淀、气体或____。", "answer": "水", "accept": ["水", "H2O"], "normalize": "zh", "explain": "复分解反应中离子结合成沉淀、气体或弱电解质（如水）时，反应才能发生。", "source": "人教版化学必修第一册 第一章第一节"}
+    ],
+    "chem-u02-i01": [
+      {"prompt": "氧化还原反应的特征是化合价升降，实质是____。", "answer": "电子转移", "accept": ["电子转移", "电子的转移"], "normalize": "zh", "explain": "氧化还原反应中元素化合价升降的原因是原子间发生电子得失或电子对偏移。", "source": "人教版化学必修第一册 第一章第三节"},
+      {"prompt": "氧化还原反应中，化合价升高的物质是____剂。", "answer": "还原", "accept": ["还原"], "normalize": "zh", "explain": "化合价升高、失电子、被氧化的物质作还原剂，发生氧化反应。", "source": "人教版化学必修第一册 第一章第三节"}
+    ],
+    "chem-u02-i02": [
+      {"prompt": "氧化还原反应中，氧化剂的氧化性大于____的氧化性。", "answer": "氧化产物", "accept": ["氧化产物"], "normalize": "zh", "explain": "根据强弱规律：氧化剂＞氧化产物，还原剂＞还原产物。", "source": "人教版化学必修第一册 第一章第三节"}
+    ],
+    "chem-u02-i03": [
+      {"prompt": "1 mol Cl2与足量NaOH溶液完全反应，转移____mol电子。", "answer": "1", "accept": ["1"], "normalize": "zh", "explain": "反应中1个Cl由0价升至+1价，另1个Cl由0价降至-1价，1 mol Cl2转移1 mol e-。", "source": "人教版化学必修第一册 第一章第三节"},
+      {"prompt": "1 mol Cu与足量稀硝酸完全反应，转移电子的物质的量为____。", "answer": "2 mol", "accept": ["2 mol", "2mol"], "normalize": "zh", "explain": "Cu被氧化为Cu2+，每个Cu失去2个电子，1 mol Cu转移2 mol e-。", "source": "人教版化学必修第一册 第一章第三节"}
+    ],
+    "chem-u02-i04": [
+      {"prompt": "元素处于最高价态时，一般只具有____性。", "answer": "氧化", "accept": ["氧化"], "normalize": "zh", "explain": "最高价态元素不能再失电子，主要表现氧化性；最低价态主要表现还原性，中间价态常兼有二者。", "source": "人教版化学必修第一册 第一章第三节"}
+    ],
+    "chem-u02-i05": [
+      {"prompt": "Na2O2与CO2反应生成Na2CO3和____。", "answer": "O2", "accept": ["O2"], "normalize": "chem", "explain": "2Na2O2+2CO2=2Na2CO3+O2，Na2O2既是氧化剂又是还原剂，该反应用于供氧。", "source": "人教版化学必修第一册 第二章第一节"}
+    ],
+    "chem-u02-i06": [
+      {"prompt": "KClO3+6HCl(浓)=KCl+3Cl2↑+3H2O中，被氧化的HCl占参加反应HCl的____。", "answer": "5/6", "accept": ["5/6", "5／6"], "normalize": "zh", "explain": "6个HCl中有5个Cl由-1价升至0价生成Cl2，另1个Cl生成KCl，未被氧化。", "source": "人教版化学必修第一册 第一章第三节"}
+    ],
+    "chem-u03-i01": [
+      {"prompt": "实验室中金属钠通常保存在____中。", "answer": "煤油", "accept": ["煤油", "石蜡油"], "normalize": "zh", "explain": "钠很活泼，会与空气中的O2、水反应，保存在煤油或石蜡油中可隔绝空气和水。", "source": "人教版化学必修第一册 第二章第一节"},
+      {"prompt": "钠与水反应时熔化成一个闪亮的小球，说明钠的熔点____。", "answer": "低", "accept": ["低", "较低"], "normalize": "zh", "explain": "钠与水反应放热，且钠的熔点低，因此熔成小球。", "source": "人教版化学必修第一册 第二章第一节"}
+    ],
+    "chem-u03-i02": [
+      {"prompt": "Na2O2与H2O反应生成的能使带火星木条复燃的气体是____。", "answer": "O2", "accept": ["O2"], "normalize": "chem", "explain": "2Na2O2+2H2O=4NaOH+O2↑，O2能使带火星的木条复燃。", "source": "人教版化学必修第一册 第二章第一节"}
+    ],
+    "chem-u03-i03": [
+      {"prompt": "加热NaHCO3固体，分解生成Na2CO3、H2O和____。", "answer": "CO2", "accept": ["CO2"], "normalize": "chem", "explain": "2NaHCO3=Na2CO3+H2O+CO2↑，Na2CO3的热稳定性比NaHCO3强。", "source": "人教版化学必修第一册 第二章第一节"},
+      {"prompt": "Na2CO3俗称纯碱或____。", "answer": "苏打", "accept": ["苏打"], "normalize": "zh", "explain": "Na2CO3俗称纯碱、苏打；NaHCO3俗称小苏打。", "source": "人教版化学必修第一册 第二章第一节"}
+    ],
+    "chem-u03-i04": [
+      {"prompt": "铁在氯气中燃烧生成的产物是____。", "answer": "FeCl3", "accept": ["FeCl3"], "normalize": "chem", "explain": "氯气氧化性强，能把铁直接氧化为+3价，生成FeCl3，现象为棕褐色烟。", "source": "人教版化学必修第一册 第二章第二节"}
+    ],
+    "chem-u03-i05": [
+      {"prompt": "氯气与水反应生成的具有漂白性的弱酸是____。", "answer": "HClO", "accept": ["HClO"], "normalize": "chem", "explain": "Cl2+H2O⇌HCl+HClO，HClO是弱酸，具有强氧化性，能漂白和杀菌消毒。", "source": "人教版化学必修第一册 第二章第二节"},
+      {"prompt": "漂白粉的有效成分是____。", "answer": "Ca(ClO)2", "accept": ["Ca(ClO)2"], "normalize": "chem", "explain": "漂白粉由CaCl2和Ca(ClO)2组成，有效成分是Ca(ClO)2，漂白时生成HClO。", "source": "人教版化学必修第一册 第二章第二节"}
+    ],
+    "chem-u03-i06": [
+      {"prompt": "实验室制取Cl2时，用饱和食盐水除去HCl，用____干燥Cl2。", "answer": "浓硫酸", "accept": ["浓硫酸", "浓H2SO4"], "normalize": "zh", "explain": "先通过饱和食盐水除去HCl，再通过浓硫酸干燥，顺序不能颠倒。", "source": "人教版化学必修第一册 第二章第二节"}
+    ],
+    "chem-u03-i07": [
+      {"prompt": "观察钾的焰色时，要透过____观察，以滤去钠的黄光。", "answer": "蓝色钴玻璃", "accept": ["蓝色钴玻璃", "钴玻璃"], "normalize": "zh", "explain": "钾的焰色为紫色，蓝色钴玻璃能滤去钠的黄光，排除钠的干扰。", "source": "人教版化学必修第一册 第二章第一节"}
+    ],
+    "chem-u04-i01": [
+      {"prompt": "1 mol任何粒子集合体所含的粒子数约为____。", "answer": "6.02×10^23", "accept": ["6.02×10^23", "6.02×10²³"], "normalize": "zh", "explain": "阿伏加德罗常数NA≈6.02×10^23 mol^-1，表示1 mol粒子集合体所含的粒子数。", "source": "人教版化学必修第一册 第二章第三节"}
+    ],
+    "chem-u04-i02": [
+      {"prompt": "H2O的摩尔质量为____。", "answer": "18 g/mol", "accept": ["18 g/mol", "18g/mol", "18 g·mol^-1", "18g·mol^-1"], "normalize": "zh", "explain": "H2O的相对分子质量为18，摩尔质量在数值上与其相等，单位为g/mol。", "source": "人教版化学必修第一册 第二章第三节"}
+    ],
+    "chem-u04-i03": [
+      {"prompt": "标准状况下，1 mol任何气体的体积约为____。", "answer": "22.4 L", "accept": ["22.4 L", "22.4L"], "normalize": "zh", "explain": "标准状况（0℃、101 kPa）下气体摩尔体积Vm≈22.4 L/mol。", "source": "人教版化学必修第一册 第二章第三节"},
+      {"prompt": "标准状况下，11.2 L O2的物质的量为____。", "answer": "0.5 mol", "accept": ["0.5 mol", "0.5mol"], "normalize": "zh", "explain": "n=V/Vm=11.2 L÷22.4 L/mol=0.5 mol。", "source": "人教版化学必修第一册 第二章第三节"}
+    ],
+    "chem-u04-i04": [
+      {"prompt": "同温同压下，气体的体积之比等于物质的量之比，也等于____之比。", "answer": "分子数", "accept": ["分子数"], "normalize": "zh", "explain": "同温同压下，气体体积之比等于物质的量之比，也等于分子数之比。", "source": "人教版化学必修第一册 第二章第三节"}
+    ],
+    "chem-u04-i05": [
+      {"prompt": "物质的量浓度c=n/V中，V表示____的体积。", "answer": "溶液", "accept": ["溶液"], "normalize": "zh", "explain": "V是溶液的体积，不是溶剂的体积，单位常用L。", "source": "人教版化学必修第一册 第二章第三节"},
+      {"prompt": "配制480 mL某浓度溶液时，应选用____mL的容量瓶。", "answer": "500", "accept": ["500", "500 mL"], "normalize": "zh", "explain": "容量瓶规格应等于或稍大于所配体积，配制480 mL溶液需选500 mL容量瓶，并按500 mL计算。", "source": "人教版化学必修第一册 第二章第三节"}
+    ],
+    "chem-u04-i06": [
+      {"prompt": "定容时俯视刻度线，所配溶液的浓度会____（填“偏高”“偏低”或“无影响”）。", "answer": "偏高", "accept": ["偏高"], "normalize": "zh", "explain": "俯视刻度线时实际液面低于刻度线，溶液体积偏小，由c=n/V可知浓度偏高。", "source": "人教版化学必修第一册 第二章第三节"}
+    ],
+    "chem-u05-i01": [
+      {"prompt": "铁与水蒸气在高温下反应生成的固体产物是____。", "answer": "Fe3O4", "accept": ["Fe3O4"], "normalize": "chem", "explain": "3Fe+4H2O(g)=Fe3O4+4H2（高温），产物是Fe3O4而不是Fe2O3。", "source": "人教版化学必修第一册 第三章第一节"},
+      {"prompt": "铁与稀盐酸反应生成的铁离子是____。", "answer": "Fe2+", "accept": ["Fe2+", "Fe^2+"], "normalize": "chem", "explain": "铁与稀盐酸反应生成FeCl2和H2，Fe被氧化为+2价。", "source": "人教版化学必修第一册 第三章第一节"}
+    ],
+    "chem-u05-i02": [
+      {"prompt": "Fe2O3的颜色是____。", "answer": "红棕色", "accept": ["红棕色", "红褐色"], "normalize": "zh", "explain": "Fe2O3为红棕色粉末，是赤铁矿的主要成分；Fe3O4为黑色。", "source": "人教版化学必修第一册 第三章第一节"}
+    ],
+    "chem-u05-i03": [
+      {"prompt": "Fe(OH)2在空气中被氧化，颜色由白色经灰绿色最终变为____。", "answer": "红褐色", "accept": ["红褐色", "红棕色"], "normalize": "zh", "explain": "4Fe(OH)2+O2+2H2O=4Fe(OH)3，Fe(OH)2白色，最终生成红褐色Fe(OH)3。", "source": "人教版化学必修第一册 第三章第一节"}
+    ],
+    "chem-u05-i04": [
+      {"prompt": "检验Fe3+时，常滴加KSCN溶液，溶液变为____。", "answer": "红色", "accept": ["红色", "红"], "normalize": "zh", "explain": "Fe3+遇SCN-形成红色配合物，可用于检验Fe3+。", "source": "人教版化学必修第一册 第三章第一节"},
+      {"prompt": "保存FeSO4溶液时，常加入少量____，防止Fe2+被氧化。", "answer": "铁粉", "accept": ["铁粉", "Fe"], "normalize": "zh", "explain": "铁粉能将Fe3+还原为Fe2+，防止FeSO4变质。", "source": "人教版化学必修第一册 第三章第一节"}
+    ],
+    "chem-u05-i05": [
+      {"prompt": "Al2O3既能与酸反应又能与碱反应生成盐和水，属于____氧化物。", "answer": "两性", "accept": ["两性"], "normalize": "zh", "explain": "Al2O3是两性氧化物，既溶于强酸又溶于强碱。", "source": "人教版化学必修第一册 第三章第二节"}
+    ],
+    "chem-u05-i06": [
+      {"prompt": "铝热反应中，作还原剂的是____。", "answer": "Al", "accept": ["Al", "铝"], "normalize": "zh", "explain": "2Al+Fe2O3=Al2O3+2Fe（高温），Al失电子作还原剂，Fe2O3作氧化剂。", "source": "人教版化学必修第一册 第三章第二节"}
+    ],
+    "chem-u05-i07": [
+      {"prompt": "合金的硬度一般比组成它的纯金属____。", "answer": "大", "accept": ["大", "高"], "normalize": "zh", "explain": "合金内原子排列改变，硬度一般比成分金属大，熔点一般比成分金属低。", "source": "人教版化学必修第一册 第三章第二节"}
+    ],
+    "chem-u06-i01": [
+      {"prompt": "元素周期表共有____个族。", "answer": "16", "accept": ["16", "十六"], "normalize": "zh", "explain": "周期表有18列，包括7个主族、7个副族、1个Ⅷ族和1个0族，共16个族。", "source": "人教版化学必修第一册 第四章第一节"}
+    ],
+    "chem-u06-i02": [
+      {"prompt": "同周期主族元素从左到右，原子半径逐渐____。", "answer": "减小", "accept": ["减小", "变小"], "normalize": "zh", "explain": "同周期从左到右核电荷数增大、电子层数相同，原子半径逐渐减小。", "source": "人教版化学必修第一册 第四章第二节"}
+    ],
+    "chem-u06-i03": [
+      {"prompt": "卤素单质中，常温常压下呈液态的是____。", "answer": "Br2", "accept": ["Br2"], "normalize": "chem", "explain": "F2、Cl2为气体，Br2为深红棕色液体，I2为紫黑色固体。", "source": "人教版化学必修第一册 第四章第二节"},
+      {"prompt": "卤化氢中稳定性最强的是____。", "answer": "HF", "accept": ["HF"], "normalize": "chem", "explain": "同主族从上到下卤化氢稳定性依次减弱，HF最稳定。", "source": "人教版化学必修第一册 第四章第二节"}
+    ],
+    "chem-u06-i04": [
+      {"prompt": "比较非金属性强弱时，应比较其最高价氧化物对应水化物的____。", "answer": "酸性", "accept": ["酸性"], "normalize": "zh", "explain": "最高价含氧酸酸性越强，中心元素的非金属性越强；不能用HCl等无氧酸的酸性比较。", "source": "人教版化学必修第一册 第四章第二节"}
+    ],
+    "chem-u06-i05": [
+      {"prompt": "Na2O2中含有的化学键是离子键和____。", "answer": "非极性共价键", "accept": ["非极性共价键", "非极性键"], "normalize": "zh", "explain": "Na2O2中Na+与O2^2-之间为离子键，O2^2-内部O—O为非极性共价键。", "source": "人教版化学必修第一册 第四章第三节"},
+      {"prompt": "只含共价键的化合物叫作____。", "answer": "共价化合物", "accept": ["共价化合物"], "normalize": "zh", "explain": "只含共价键的化合物是共价化合物；含离子键的化合物是离子化合物。", "source": "人教版化学必修第一册 第四章第三节"}
+    ],
+    "chem-u06-i06": [
+      {"prompt": "化学反应的本质是旧化学键断裂和____。", "answer": "新化学键形成", "accept": ["新化学键形成", "新键形成", "成键"], "normalize": "zh", "explain": "化学反应中旧键断裂、新键形成，同时伴随能量变化。", "source": "人教版化学必修第一册 第四章第三节"}
+    ],
+    "chem-u07-i01": [
+      {"prompt": "硫在纯氧中燃烧，火焰呈____。", "answer": "蓝紫色", "accept": ["蓝紫色", "蓝紫"], "normalize": "zh", "explain": "硫在空气中燃烧呈淡蓝色火焰，在纯氧中呈蓝紫色火焰，都生成SO2。", "source": "人教版化学必修第二册 第五章第一节"}
+    ],
+    "chem-u07-i02": [
+      {"prompt": "SO2使品红溶液褪色后，加热，溶液____。", "answer": "恢复红色", "accept": ["恢复红色", "变红", "恢复原色"], "normalize": "zh", "explain": "SO2与品红结合生成不稳定的无色物质，加热后该物质分解，品红恢复红色。", "source": "人教版化学必修第二册 第五章第一节"},
+      {"prompt": "SO2使酸性KMnO4溶液褪色，体现了SO2的____性。", "answer": "还原", "accept": ["还原"], "normalize": "zh", "explain": "SO2中S为+4价，能被酸性KMnO4氧化为+6价，表现还原性。", "source": "人教版化学必修第二册 第五章第一节"}
+    ],
+    "chem-u07-i03": [
+      {"prompt": "常温下浓硫酸能使铁、铝钝化，体现了浓硫酸的____性。", "answer": "强氧化", "accept": ["强氧化", "氧化"], "normalize": "zh", "explain": "浓硫酸使Fe、Al表面生成致密氧化膜而钝化，体现强氧化性。", "source": "人教版化学必修第二册 第五章第一节"}
+    ],
+    "chem-u07-i04": [
+      {"prompt": "检验SO4^2-时，加入BaCl2溶液前先加稀盐酸酸化，产生的白色沉淀是____。", "answer": "BaSO4", "accept": ["BaSO4"], "normalize": "chem", "explain": "Ba2+与SO4^2-生成白色BaSO4沉淀，BaSO4不溶于稀盐酸，可排除碳酸盐等干扰。", "source": "人教版化学必修第二册 第五章第一节"}
+    ],
+    "chem-u07-i05": [
+      {"prompt": "NO2与水反应时，被氧化的NO2与被还原的NO2的物质的量之比为____。", "answer": "2:1", "accept": ["2:1", "2∶1"], "normalize": "zh", "explain": "3NO2+H2O=2HNO3+NO，2个NO2被氧化为HNO3，1个NO2被还原为NO。", "source": "人教版化学必修第二册 第五章第二节"},
+      {"prompt": "实验室收集NO应采用____法。", "answer": "排水", "accept": ["排水", "排水法"], "normalize": "zh", "explain": "NO难溶于水且易与空气中的O2反应，只能用排水法收集。", "source": "人教版化学必修第二册 第五章第二节"}
+    ],
+    "chem-u07-i06": [
+      {"prompt": "检验NH4+时，加入NaOH浓溶液并加热，产生的能使湿润红色石蕊试纸变蓝的气体是____。", "answer": "NH3", "accept": ["NH3"], "normalize": "chem", "explain": "NH4+与OH-共热生成NH3，NH3使湿润的红色石蕊试纸变蓝。", "source": "人教版化学必修第二册 第五章第二节"}
+    ],
+    "chem-u07-i07": [
+      {"prompt": "浓硝酸与铜反应的主要还原产物是____。", "answer": "NO2", "accept": ["NO2"], "normalize": "chem", "explain": "浓硝酸氧化性强，与铜反应时被还原为红棕色NO2，不生成H2。", "source": "人教版化学必修第二册 第五章第二节"}
+    ],
+    "chem-u08-i01": [
+      {"prompt": "断开化学键吸收能量，形成化学键____能量。", "answer": "放出", "accept": ["放出", "释放"], "normalize": "zh", "explain": "断键吸热、成键放热，二者能量差决定反应是吸热还是放热。", "source": "人教版化学必修第二册 第六章第一节"},
+      {"prompt": "反应物总能量高于生成物总能量的反应属于____反应。", "answer": "放热", "accept": ["放热"], "normalize": "zh", "explain": "反应物总能量高于生成物总能量时，反应释放能量，ΔH＜0。", "source": "人教版化学必修第二册 第六章第一节"}
+    ],
+    "chem-u08-i02": [
+      {"prompt": "锌铜稀硫酸原电池中，负极材料是____。", "answer": "Zn", "accept": ["Zn", "锌"], "normalize": "zh", "explain": "锌比铜活泼，作负极失电子被氧化；铜作正极，H+在铜片得电子生成H2。", "source": "人教版化学必修第二册 第六章第一节"},
+      {"prompt": "原电池中，电子由负极经导线流向____。", "answer": "正极", "accept": ["正极"], "normalize": "zh", "explain": "电子从负极经外电路流向正极，电流方向与电子流向相反。", "source": "人教版化学必修第二册 第六章第一节"}
+    ],
+    "chem-u08-i03": [
+      {"prompt": "反应N2+3H2⇌2NH3中，v(N2)=0.1 mol/(L·s)，则v(NH3)=____mol/(L·s)。", "answer": "0.2", "accept": ["0.2"], "normalize": "zh", "explain": "速率之比等于化学计量数之比，v(N2):v(NH3)=1:2，故v(NH3)=0.2 mol/(L·s)。", "source": "人教版化学必修第二册 第六章第二节"}
+    ],
+    "chem-u08-i04": [
+      {"prompt": "化学平衡状态中，正反应速率与逆反应速率____且不为零。", "answer": "相等", "accept": ["相等"], "normalize": "zh", "explain": "化学平衡时v正=v逆≠0，各组分浓度不再改变，是动态平衡。", "source": "人教版化学必修第二册 第六章第二节"}
+    ],
+    "chem-u08-i05": [
+      {"prompt": "升高温度，化学平衡向____方向移动。", "answer": "吸热", "accept": ["吸热"], "normalize": "zh", "explain": "升高温度，平衡向吸热方向移动，以减弱温度升高对平衡的影响。", "source": "人教版化学必修第二册 第六章第二节"}
+    ],
+    "chem-u08-i06": [
+      {"prompt": "化学平衡是可逆反应在一定条件下所能达到的____限度。", "answer": "最大", "accept": ["最大", "最大限度"], "normalize": "zh", "explain": "可逆反应不能进行到底，化学平衡是其在一定条件下所能达到的最大限度。", "source": "人教版化学必修第二册 第六章第二节"}
+    ],
+    "chem-u09-i01": [
+      {"prompt": "甲烷分子中4个C—H键的键角约为____。", "answer": "109°28′", "accept": ["109°28′", "109°28'", "109°28"], "normalize": "zh", "explain": "甲烷为正四面体形，4个C—H键完全相同，键角约为109°28′。", "source": "人教版化学必修第二册 第七章第一节"}
+    ],
+    "chem-u09-i02": [
+      {"prompt": "乙烯能使溴水褪色，是因为分子中含有____。", "answer": "碳碳双键", "accept": ["碳碳双键", "C=C"], "normalize": "zh", "explain": "乙烯中碳碳双键的π键易断裂，能与Br2发生加成反应使溴水褪色。", "source": "人教版化学必修第二册 第七章第二节"},
+      {"prompt": "乙烯加聚的产物是____。", "answer": "聚乙烯", "accept": ["聚乙烯"], "normalize": "zh", "explain": "nCH2=CH2→[CH2—CH2]n，乙烯加聚生成聚乙烯。", "source": "人教版化学必修第二册 第七章第二节"}
+    ],
+    "chem-u09-i03": [
+      {"prompt": "苯与液溴在FeBr3催化下发生取代反应，生成的主要有机产物是____。", "answer": "溴苯", "accept": ["溴苯"], "normalize": "zh", "explain": "苯与液溴在FeBr3催化下生成溴苯和HBr；苯与溴水不反应，只发生萃取。", "source": "人教版化学必修第二册 第七章第二节"}
+    ],
+    "chem-u09-i04": [
+      {"prompt": "乙醇催化氧化的产物是____。", "answer": "乙醛", "accept": ["乙醛"], "normalize": "zh", "explain": "乙醇在Cu或Ag催化并加热时被氧化为乙醛，羟基上的H和与羟基相连碳上的H脱去。", "source": "人教版化学必修第二册 第七章第三节"}
+    ],
+    "chem-u09-i05": [
+      {"prompt": "乙酸乙酯的制备中，饱和Na2CO3溶液的作用之一是降低乙酸乙酯的____。", "answer": "溶解度", "accept": ["溶解度"], "normalize": "zh", "explain": "饱和Na2CO3溶液能中和乙酸、溶解乙醇，并降低乙酸乙酯的溶解度，便于分层。", "source": "人教版化学必修第二册 第七章第三节"},
+      {"prompt": "乙酸与乙醇的酯化反应中，浓硫酸起催化剂和____剂的作用。", "answer": "吸水", "accept": ["吸水"], "normalize": "zh", "explain": "浓硫酸既作催化剂，又作吸水剂，促进反应向生成酯的方向进行。", "source": "人教版化学必修第二册 第七章第三节"}
+    ],
+    "chem-u09-i06": [
+      {"prompt": "淀粉遇碘变____。", "answer": "蓝色", "accept": ["蓝色", "蓝"], "normalize": "zh", "explain": "碘单质遇淀粉显蓝色，可用于检验I2或淀粉。", "source": "人教版化学必修第二册 第七章第四节"}
+    ],
+    "chem-u09-i07": [
+      {"prompt": "聚乙烯的单体是____。", "answer": "CH2=CH2", "accept": ["CH2=CH2", "CH2=CH₂"], "normalize": "chem", "explain": "聚乙烯链节为—CH2—CH2—，其单体为乙烯CH2=CH2。", "source": "人教版化学必修第二册 第七章第二节"}
+    ],
+    "chem-u10-i01": [
+      {"prompt": "工业上冶炼铝时，电解的是熔融的____。", "answer": "Al2O3", "accept": ["Al2O3"], "normalize": "chem", "explain": "工业上电解熔融Al2O3制铝，冰晶石作助熔剂；AlCl3熔融态不导电，不能用于电解制铝。", "source": "人教版化学必修第二册 第八章第一节"},
+      {"prompt": "高炉炼铁中，作还原剂的物质是____。", "answer": "CO", "accept": ["CO", "一氧化碳"], "normalize": "zh", "explain": "Fe2O3+3CO=2Fe+3CO2（高温），CO作还原剂，Fe2O3作氧化剂。", "source": "人教版化学必修第二册 第八章第一节"}
+    ],
+    "chem-u10-i02": [
+      {"prompt": "海水提溴过程中，用来氧化Br-的试剂是____。", "answer": "Cl2", "accept": ["Cl2"], "normalize": "chem", "explain": "海水提溴先用Cl2将Br-氧化为Br2，再用SO2吸收富集，最后再次氧化、蒸馏。", "source": "人教版化学必修第二册 第八章第一节"}
+    ],
+    "chem-u10-i03": [
+      {"prompt": "石油分馏属于____变化。", "answer": "物理", "accept": ["物理"], "normalize": "zh", "explain": "石油分馏利用各组分沸点不同分离，没有生成新物质，属于物理变化。", "source": "人教版化学必修第二册 第八章第一节"}
+    ],
+    "chem-u10-i04": [
+      {"prompt": "光导纤维的主要成分是____。", "answer": "SiO2", "accept": ["SiO2"], "normalize": "chem", "explain": "光导纤维的主要成分是SiO2，高纯硅则用于芯片和太阳能电池。", "source": "人教版化学必修第二册 第五章第三节"}
+    ],
+    "chem-u10-i05": [
+      {"prompt": "化合反应和加成反应的原子利用率通常为____。", "answer": "100%", "accept": ["100%", "100％"], "normalize": "zh", "explain": "化合反应和加成反应中反应物的原子全部进入目标产物，原子利用率为100%。", "source": "人教版化学必修第二册 第八章第三节"}
+    ],
+    "chem-u10-i06": [
+      {"prompt": "酸雨的pH小于____。", "answer": "5.6", "accept": ["5.6"], "normalize": "zh", "explain": "正常雨水因溶有CO2呈弱酸性，酸雨指pH＜5.6的降水，主要由SO2、NOx引起。", "source": "人教版化学必修第二册 第八章第二节、第三节"}
+    ],
+    "chem-u11-i01": [
+      {"prompt": "放热反应的ΔH____0（填“＞”或“＜”）。", "answer": "＜", "accept": ["＜", "<"], "normalize": "zh", "explain": "放热反应ΔH＜0，吸热反应ΔH＞0。", "source": "人教版化学选择性必修1 第一章第一节"}
+    ],
+    "chem-u11-i02": [
+      {"prompt": "完整的热化学方程式必须标明物质的聚集状态和____。", "answer": "ΔH", "accept": ["ΔH", "焓变"], "normalize": "zh", "explain": "热化学方程式要标明物质聚集状态和ΔH，且ΔH与化学计量数相对应。", "source": "人教版化学选择性必修1 第一章第一节"}
+    ],
+    "chem-u11-i03": [
+      {"prompt": "强酸与强碱稀溶液反应生成1 mol H2O(l)时，中和热ΔH约为____kJ/mol。", "answer": "-57.3", "accept": ["-57.3", "−57.3", "-57.3 kJ/mol"], "normalize": "zh", "explain": "强酸与强碱稀溶液生成1 mol H2O(l)的中和热ΔH=-57.3 kJ/mol。", "source": "人教版化学选择性必修1 第一章第一节"},
+      {"prompt": "燃烧热是指1 mol纯物质____燃烧生成稳定氧化物时放出的热量。", "answer": "完全", "accept": ["完全"], "normalize": "zh", "explain": "燃烧热要求1 mol纯物质完全燃烧生成指定稳定氧化物，如C→CO2(g)、H→H2O(l)。", "source": "人教版化学选择性必修1 第一章第一节"}
+    ],
+    "chem-u11-i04": [
+      {"prompt": "中和热测定实验中，搅拌溶液应使用环形____搅拌棒。", "answer": "玻璃", "accept": ["玻璃"], "normalize": "zh", "explain": "铜导热性好会使热量散失，应使用环形玻璃搅拌棒，迅速混合并减少热损失。", "source": "人教版化学选择性必修1 第一章第一节"}
+    ],
+    "chem-u11-i05": [
+      {"prompt": "盖斯定律指出，化学反应的反应热只与始态和终态有关，与反应____无关。", "answer": "途径", "accept": ["途径", "反应途径"], "normalize": "zh", "explain": "焓是状态函数，反应热只取决于始态和终态，与反应途径无关。", "source": "人教版化学选择性必修1 第一章第二节"},
+      {"prompt": "将热化学方程式倒写时，ΔH的数值不变，符号____。", "answer": "相反", "accept": ["相反", "变号"], "normalize": "zh", "explain": "热化学方程式倒写时，物质状态不变，ΔH数值不变、符号相反。", "source": "人教版化学选择性必修1 第一章第二节"}
+    ],
+    "chem-u11-i06": [
+      {"prompt": "等量的同种可燃物完全燃烧比不完全燃烧放出的热量____。", "answer": "多", "accept": ["多", "大"], "normalize": "zh", "explain": "等量同种可燃物完全燃烧放热多；不完全燃烧还生成CO等，释放热量少。", "source": "人教版化学选择性必修1 第一章第一节"}
+    ],
+    "chem-u12-i01": [
+      {"prompt": "同一反应中，用不同物质表示的反应速率之比等于其____之比。", "answer": "化学计量数", "accept": ["化学计量数", "计量数"], "normalize": "zh", "explain": "同一反应中，各物质表示的反应速率之比等于化学方程式中的化学计量数之比。", "source": "人教版化学选择性必修1 第二章第一节"}
+    ],
+    "chem-u12-i02": [
+      {"prompt": "催化剂能降低反应的____，从而加快反应速率。", "answer": "活化能", "accept": ["活化能"], "normalize": "zh", "explain": "催化剂降低反应活化能，增大活化分子百分数，从而加快速率。", "source": "人教版化学选择性必修1 第二章第一节"},
+      {"prompt": "催化剂不改变反应的ΔH，也不改变平衡____率。", "answer": "转化", "accept": ["转化"], "normalize": "zh", "explain": "催化剂改变反应历程、降低活化能，但不改变ΔH和平衡转化率。", "source": "人教版化学选择性必修1 第二章第一节"}
+    ],
+    "chem-u12-i03": [
+      {"prompt": "恒温恒容下，向有气体参加的反应体系中充入惰性气体，反应速率____。", "answer": "不变", "accept": ["不变", "不改变"], "normalize": "zh", "explain": "恒温恒容充入惰性气体，反应物浓度不变，单位体积内活化分子数不变，速率不变。", "source": "人教版化学选择性必修1 第二章第一节"}
+    ],
+    "chem-u12-i04": [
+      {"prompt": "化学平衡是一种____平衡，反应并未停止。", "answer": "动态", "accept": ["动态"], "normalize": "zh", "explain": "化学平衡时正、逆反应仍在进行且速率相等，是动态平衡。", "source": "人教版化学选择性必修1 第二章第二节"}
+    ],
+    "chem-u12-i05": [
+      {"prompt": "化学平衡常数K只与____有关。", "answer": "温度", "accept": ["温度"], "normalize": "zh", "explain": "平衡常数K只与温度有关，温度改变K一定改变；浓度、压强和催化剂不改变K。", "source": "人教版化学选择性必修1 第二章第二节"}
+    ],
+    "chem-u12-i06": [
+      {"prompt": "对于2SO2(g)+O2(g)⇌2SO3(g)，增大压强，平衡向气体体积____的方向移动。", "answer": "减小", "accept": ["减小", "缩小"], "normalize": "zh", "explain": "增大压强，平衡向气体体积减小的方向移动；该反应正向气体物质的量由3变为2。", "source": "人教版化学选择性必修1 第二章第二节"},
+      {"prompt": "使用催化剂，化学平衡____。", "answer": "不移动", "accept": ["不移动", "不"], "normalize": "zh", "explain": "催化剂同等程度改变正、逆反应速率，平衡不移动，只缩短达到平衡的时间。", "source": "人教版化学选择性必修1 第二章第二节"}
+    ],
+    "chem-u12-i07": [
+      {"prompt": "根据ΔG=ΔH-TΔS，当ΔH＜0、ΔS＞0时，反应在____温度下都能自发进行。", "answer": "任何", "accept": ["任何", "所有"], "normalize": "zh", "explain": "ΔH＜0、ΔS＞0时，ΔG=ΔH-TΔS＜0，任何温度下都能自发进行。", "source": "人教版化学选择性必修1 第二章第三节、第四节"}
+    ],
+    "chem-u13-i01": [
+      {"prompt": "弱电解质电离平衡时，分子电离成离子的速率与离子结合成分子的速率____。", "answer": "相等", "accept": ["相等"], "normalize": "zh", "explain": "电离平衡时，弱电解质分子电离成离子的速率与离子结合成分子的速率相等。", "source": "人教版化学选择性必修1 第三章第一节"}
+    ],
+    "chem-u13-i02": [
+      {"prompt": "25℃时，水的离子积Kw=____。", "answer": "1.0×10^-14", "accept": ["1.0×10^-14", "1×10^-14", "10^-14"], "normalize": "zh", "explain": "25℃时水电离出的c(H+)=c(OH-)=1.0×10^-7 mol/L，Kw=1.0×10^-14。", "source": "人教版化学选择性必修1 第三章第二节"},
+      {"prompt": "25℃时，0.01 mol/L盐酸的pH=____。", "answer": "2", "accept": ["2", "pH=2"], "normalize": "zh", "explain": "0.01 mol/L盐酸中c(H+)=10^-2 mol/L，pH=-lg c(H+)=2。", "source": "人教版化学选择性必修1 第三章第二节"}
+    ],
+    "chem-u13-i03": [
+      {"prompt": "用NaOH标准溶液滴定未知浓度盐酸，选酚酞作指示剂，终点时溶液由无色变为____。", "answer": "浅红色", "accept": ["浅红色", "浅红", "粉红"], "normalize": "zh", "explain": "无色酚酞在碱性溶液中变浅红色，半分钟内不褪色即为滴定终点。", "source": "人教版化学选择性必修1 第三章第二节"}
+    ],
+    "chem-u13-i04": [
+      {"prompt": "盐类水解是吸热过程，升高温度能____水解。", "answer": "促进", "accept": ["促进"], "normalize": "zh", "explain": "盐类水解吸热，升高温度使水解平衡向水解方向移动。", "source": "人教版化学选择性必修1 第三章第三节"},
+      {"prompt": "配制FeCl3溶液时加入少量盐酸，目的是抑制Fe3+____。", "answer": "水解", "accept": ["水解"], "normalize": "zh", "explain": "Fe3+水解使溶液显酸性，加入少量盐酸可增大c(H+)，抑制Fe3+水解。", "source": "人教版化学选择性必修1 第三章第三节"}
+    ],
+    "chem-u13-i05": [
+      {"prompt": "向AgCl悬浊液中加入KI溶液，白色沉淀转化为黄色沉淀，说明AgI的溶解度比AgCl____。", "answer": "小", "accept": ["小", "更小"], "normalize": "zh", "explain": "沉淀向溶解度更小的方向转化，AgCl白色沉淀转化为AgI黄色沉淀。", "source": "人教版化学选择性必修1 第三章第四节"}
+    ],
+    "chem-u13-i06": [
+      {"prompt": "CH3COONa溶液中，电荷守恒表达式为c(Na+)+c(H+)=c(CH3COO-)+c(____)。", "answer": "OH-", "accept": ["OH-", "OH^-"], "normalize": "chem", "explain": "CH3COONa溶液中电荷守恒为c(Na+)+c(H+)=c(CH3COO-)+c(OH-)。", "source": "人教版化学选择性必修1 第三章第三节"}
+    ],
+    "chem-u13-i07": [
+      {"prompt": "25℃时，将pH=2的盐酸加水稀释100倍，所得溶液的pH=____。", "answer": "4", "accept": ["4", "pH=4"], "normalize": "zh", "explain": "强酸稀释100倍，c(H+)由10^-2 mol/L变为10^-4 mol/L，pH=4。", "source": "人教版化学选择性必修1 第三章第二节"}
+    ],
+    "chem-u14-i01": [
+      {"prompt": "原电池中，负极发生____反应。", "answer": "氧化", "accept": ["氧化"], "normalize": "zh", "explain": "原电池负极失电子发生氧化反应，正极得电子发生还原反应。", "source": "人教版化学选择性必修1 第四章第一节"}
+    ],
+    "chem-u14-i02": [
+      {"prompt": "铅蓄电池放电时，正极材料是____。", "answer": "PbO2", "accept": ["PbO2"], "normalize": "chem", "explain": "铅蓄电池放电时，负极Pb、正极PbO2均转化为PbSO4，电解质为稀硫酸。", "source": "人教版化学选择性必修1 第四章第一节"}
+    ],
+    "chem-u14-i03": [
+      {"prompt": "电解池中，发生氧化反应的电极是____。", "answer": "阳极", "accept": ["阳极"], "normalize": "zh", "explain": "电解池中阳极失电子发生氧化反应，阴极得电子发生还原反应。", "source": "人教版化学选择性必修1 第四章第二节"},
+      {"prompt": "电解CuCl2溶液时，阴极析出的物质是____。", "answer": "Cu", "accept": ["Cu", "铜"], "normalize": "zh", "explain": "电解CuCl2溶液时，阴极Cu2+得电子析出Cu，阳极Cl-失电子生成Cl2。", "source": "人教版化学选择性必修1 第四章第二节"}
+    ],
+    "chem-u14-i04": [
+      {"prompt": "氯碱工业中，电解饱和食盐水，阳极产物是____。", "answer": "Cl2", "accept": ["Cl2"], "normalize": "chem", "explain": "氯碱工业阳极产生Cl2，阴极产生H2和NaOH；阳离子交换膜防止Cl2与NaOH反应。", "source": "人教版化学选择性必修1 第四章第二节"}
+    ],
+    "chem-u14-i05": [
+      {"prompt": "钢铁在酸性较强的溶液中主要发生析氢腐蚀，正极产物是____。", "answer": "H2", "accept": ["H2"], "normalize": "chem", "explain": "析氢腐蚀中，正极H+得电子生成H2，负极Fe失电子生成Fe2+。", "source": "人教版化学选择性必修1 第四章第三节"},
+      {"prompt": "钢铁在潮湿的中性或弱酸性环境中主要发生____腐蚀。", "answer": "吸氧", "accept": ["吸氧"], "normalize": "zh", "explain": "中性或弱酸性环境中，钢铁主要发生吸氧腐蚀，正极O2得电子生成OH-。", "source": "人教版化学选择性必修1 第四章第三节"}
+    ],
+    "chem-u14-i06": [
+      {"prompt": "船底镶嵌锌块保护铁的方法属于____法。", "answer": "牺牲阳极", "accept": ["牺牲阳极", "牺牲阳极法", "牺牲阳极的阴极保护法"], "normalize": "zh", "explain": "船底镶嵌更活泼的锌块，锌作负极被腐蚀，铁作正极被保护，属于牺牲阳极法。", "source": "人教版化学选择性必修1 第四章第三节"}
+    ],
+    "chem-u15-i01": [
+      {"prompt": "基态Fe原子的价电子排布式为____。", "answer": "3d6 4s2", "accept": ["3d6 4s2", "3d⁶4s²"], "normalize": "chem", "explain": "Fe原子序数为26，基态价电子排布式为3d6 4s2。", "source": "人教版化学选择性必修2 第一章第一节"},
+      {"prompt": "基态Cu原子的价电子排布式为____。", "answer": "3d10 4s1", "accept": ["3d10 4s1", "3d¹⁰4s¹"], "normalize": "chem", "explain": "Cu原子序数为29，3d轨道全充满、4s轨道半充满时能量更低，价电子排布式为3d10 4s1。", "source": "人教版化学选择性必修2 第一章第一节"}
+    ],
+    "chem-u15-i02": [
+      {"prompt": "泡利不相容原理指出，一个原子轨道最多容纳____个电子。", "answer": "2", "accept": ["2", "2个"], "normalize": "zh", "explain": "一个原子轨道最多容纳2个电子，且其自旋方向相反。", "source": "人教版化学选择性必修2 第一章第一节"}
+    ],
+    "chem-u15-i03": [
+      {"prompt": "质子数相同、中子数不同的同一元素的不同核素互称为____。", "answer": "同位素", "accept": ["同位素"], "normalize": "zh", "explain": "质子数相同、中子数不同的同一元素的不同核素互为同位素。", "source": "人教版化学选择性必修2 第一章第一节"}
+    ],
+    "chem-u15-i04": [
+      {"prompt": "元素周期表中电负性最大的元素是____。", "answer": "F", "accept": ["F", "氟"], "normalize": "zh", "explain": "同周期从左到右电负性增大，同主族从上到下减小，F的电负性最大。", "source": "人教版化学选择性必修2 第一章第二节"}
+    ],
+    "chem-u15-i05": [
+      {"prompt": "元素周期表中，s区包括第ⅠA族和第____族。", "answer": "ⅡA", "accept": ["ⅡA", "IIA", "第ⅡA族", "第IIA族"], "normalize": "zh", "explain": "s区包括第ⅠA族和第ⅡA族；p区包括第ⅢA～ⅦA族和0族。", "source": "人教版化学选择性必修2 第一章第二节"}
+    ],
+    "chem-u15-i06": [
+      {"prompt": "某元素的逐级电离能中，I4突然大幅增大，说明该元素通常显____价。", "answer": "+3", "accept": ["+3", "＋3", "3"], "normalize": "zh", "explain": "逐级电离能突增说明失去该电子后进入更内层，I4突增表明该元素通常显+3价。", "source": "人教版化学选择性必修2 第一章第二节"}
+    ],
+    "chem-u16-i01": [
+      {"prompt": "乙烯分子中含有的π键数目是____。", "answer": "1", "accept": ["1", "1个"], "normalize": "zh", "explain": "乙烯含1个C=C双键，双键由1个σ键和1个π键组成。", "source": "人教版化学选择性必修2 第二章第一节"}
+    ],
+    "chem-u16-i02": [
+      {"prompt": "NH3中心原子的杂化方式是____。", "answer": "sp3", "accept": ["sp3", "sp^3"], "normalize": "chem", "explain": "NH3中心N有3个σ键和1对孤电子对，价层电子对数为4，采取sp3杂化。", "source": "人教版化学选择性必修2 第二章第二节"}
+    ],
+    "chem-u16-i03": [
+      {"prompt": "CO2属于____分子（填“极性”或“非极性”）。", "answer": "非极性", "accept": ["非极性"], "normalize": "zh", "explain": "CO2为直线形，两个C=O键极性大小相等、方向相反，正负电荷中心重合，为非极性分子。", "source": "人教版化学选择性必修2 第二章第三节"}
+    ],
+    "chem-u16-i04": [
+      {"prompt": "氢键通常存在于H与N、O、____之间。", "answer": "F", "accept": ["F", "氟"], "normalize": "zh", "explain": "N、O、F电负性大、原子半径小，能与H形成氢键。", "source": "人教版化学选择性必修2 第二章第三节"}
+    ],
+    "chem-u16-i05": [
+      {"prompt": "金刚石属于____晶体。", "answer": "共价", "accept": ["共价", "共价晶体", "原子"], "normalize": "zh", "explain": "金刚石中碳原子以共价键构成空间网状结构，属于共价晶体（原子晶体）。", "source": "人教版化学选择性必修2 第三章第二节、第三节"}
+    ],
+    "chem-u16-i06": [
+      {"prompt": "一个NaCl晶胞中实际含有的Na+数目为____。", "answer": "4", "accept": ["4", "4个"], "normalize": "zh", "explain": "NaCl晶胞中Na+位于顶点和面心，8×1/8+6×1/2=4。", "source": "人教版化学选择性必修2 第三章第二节、第三节"},
+      {"prompt": "CsCl晶胞中每个Cs+周围最近的Cl-数目为____。", "answer": "8", "accept": ["8", "8个"], "normalize": "zh", "explain": "CsCl晶胞中Cs+位于体心，周围最近且距离相等的Cl-位于8个顶点，配位数为8。", "source": "人教版化学选择性必修2 第三章第二节、第三节"}
+    ],
+    "chem-u16-i07": [
+      {"prompt": "向CuSO4溶液中逐滴加入氨水，先产生蓝色沉淀，继续滴加后沉淀溶解，溶液变为____。", "answer": "深蓝色", "accept": ["深蓝色", "深蓝"], "normalize": "zh", "explain": "先生成Cu(OH)2蓝色沉淀，继续滴加氨水生成[Cu(NH3)4]2+，溶液呈深蓝色。", "source": "人教版化学选择性必修2 第三章第四节"}
+    ],
+    "chem-u17-i01": [
+      {"prompt": "羧基的结构简式是____。", "answer": "—COOH", "accept": ["—COOH", "-COOH", "COOH"], "normalize": "chem", "explain": "羧基由羰基和羟基组成，结构简式为—COOH，乙酸含该官能团。", "source": "人教版化学选择性必修3 第一章第一节"}
+    ],
+    "chem-u17-i02": [
+      {"prompt": "乙烯与水在一定条件下加成生成____。", "answer": "乙醇", "accept": ["乙醇", "CH3CH2OH"], "normalize": "zh", "explain": "CH2=CH2+H2O→CH3CH2OH（催化剂、加热、加压），属于加成反应。", "source": "人教版化学选择性必修3 第二章第二节"}
+    ],
+    "chem-u17-i03": [
+      {"prompt": "苯的硝化反应中，浓硫酸除作催化剂外，还起____剂的作用。", "answer": "吸水", "accept": ["吸水"], "normalize": "zh", "explain": "苯的硝化中浓硫酸作催化剂和吸水剂，促使平衡向生成硝基苯的方向移动。", "source": "人教版化学选择性必修3 第二章第三节"}
+    ],
+    "chem-u17-i04": [
+      {"prompt": "溴乙烷在NaOH乙醇溶液中加热，主要发生____反应。", "answer": "消去", "accept": ["消去", "消除"], "normalize": "zh", "explain": "溴乙烷在NaOH乙醇溶液中加热发生消去反应，生成乙烯、NaBr和H2O。", "source": "人教版化学选择性必修3 第三章第一节"},
+      {"prompt": "溴乙烷水解后，检验Br-时需先加稀硝酸酸化，再加____溶液。", "answer": "AgNO3", "accept": ["AgNO3"], "normalize": "chem", "explain": "卤代烃水解后先加稀硝酸中和NaOH，再加AgNO3溶液，根据沉淀颜色检验卤素。", "source": "人教版化学选择性必修3 第三章第一节"}
+    ],
+    "chem-u17-i05": [
+      {"prompt": "苯酚遇FeCl3溶液显____。", "answer": "紫色", "accept": ["紫色", "紫"], "normalize": "zh", "explain": "苯酚遇FeCl3溶液显紫色，可用于检验苯酚。", "source": "人教版化学选择性必修3 第三章第二节"}
+    ],
+    "chem-u17-i06": [
+      {"prompt": "乙醛发生银镜反应时，每1 mol乙醛生成____mol Ag。", "answer": "2", "accept": ["2"], "normalize": "zh", "explain": "乙醛中醛基被氧化为羧基，每1 mol乙醛生成2 mol Ag。", "source": "人教版化学选择性必修3 第三章第三节"},
+      {"prompt": "乙醛与新制Cu(OH)2悬浊液加热反应，生成____沉淀。", "answer": "砖红色", "accept": ["砖红色", "砖红"], "normalize": "zh", "explain": "乙醛与新制Cu(OH)2悬浊液加热反应生成砖红色Cu2O沉淀。", "source": "人教版化学选择性必修3 第三章第三节"}
+    ],
+    "chem-u17-i07": [
+      {"prompt": "乙酸乙酯在NaOH溶液中水解，生成乙酸钠和____。", "answer": "乙醇", "accept": ["乙醇", "C2H5OH"], "normalize": "zh", "explain": "CH3COOC2H5+NaOH→CH3COONa+C2H5OH，碱性条件下酯的水解趋于完全。", "source": "人教版化学选择性必修3 第三章第四节"}
+    ],
+    "chem-u18-i01": [
+      {"prompt": "C5H12有____种同分异构体（不考虑立体异构）。", "answer": "3", "accept": ["3", "3种"], "normalize": "zh", "explain": "C5H12有正戊烷、异戊烷、新戊烷3种同分异构体。", "source": "人教版化学选择性必修3 第一章第一节"}
+    ],
+    "chem-u18-i02": [
+      {"prompt": "质谱图中，分子离子峰的质荷比通常等于该有机物的____。", "answer": "相对分子质量", "accept": ["相对分子质量"], "normalize": "zh", "explain": "质谱中分子离子峰的质荷比数值上等于该化合物的相对分子质量。", "source": "人教版化学选择性必修3 第一章第二节"}
+    ],
+    "chem-u18-i03": [
+      {"prompt": "有机合成中，从目标分子逆向拆解为简单原料的方法叫作____分析。", "answer": "逆合成", "accept": ["逆合成", "逆合成分析", "逆向合成"], "normalize": "zh", "explain": "逆合成分析从目标分子出发，逆向拆解为简单原料，再设计正向合成路线。", "source": "人教版化学选择性必修3 第三章第五节"}
+    ],
+    "chem-u18-i04": [
+      {"prompt": "蔗糖水解的产物是葡萄糖和____。", "answer": "果糖", "accept": ["果糖"], "normalize": "zh", "explain": "蔗糖水解生成葡萄糖和果糖；麦芽糖水解生成2分子葡萄糖。", "source": "人教版化学选择性必修3 第四章第一节"},
+      {"prompt": "淀粉完全水解的最终产物是____。", "answer": "葡萄糖", "accept": ["葡萄糖"], "normalize": "zh", "explain": "淀粉、纤维素等多糖完全水解的最终产物都是葡萄糖。", "source": "人教版化学选择性必修3 第四章第一节"}
+    ],
+    "chem-u18-i05": [
+      {"prompt": "蛋白质遇浓硝酸会变____。", "answer": "黄色", "accept": ["黄色", "黄"], "normalize": "zh", "explain": "蛋白质遇浓硝酸发生颜色反应变黄；灼烧产生烧焦羽毛气味。", "source": "人教版化学选择性必修3 第四章第二节、第三节"}
+    ],
+    "chem-u18-i06": [
+      {"prompt": "缩聚反应与加聚反应相比，除生成高分子外，还生成____。", "answer": "小分子", "accept": ["小分子", "小分子物质"], "normalize": "zh", "explain": "缩聚反应生成高分子和小分子（如H2O、HCl），加聚反应只生成高分子。", "source": "人教版化学选择性必修3 第五章第一节"}
+    ],
+    "chem-u18-i07": [
+      {"prompt": "聚氯乙烯的单体是____。", "answer": "CH2=CHCl", "accept": ["CH2=CHCl", "CH₂=CHCl"], "normalize": "chem", "explain": "聚氯乙烯链节为—CH2—CHCl—，单体为氯乙烯CH2=CHCl。", "source": "人教版化学选择性必修3 第五章第二节"}
+    ]
+  },
+  "sources": [
+    {"name": "【人教版化学】必修1 知识点默写小纸条（PDF版，含答案）", "url": "https://zy.21cnjy.com/25269584", "note": "仅用于参关键技术空、常考结论和命题角度，题目为重新表述。"},
+    {"name": "【人教版化学】选修1 知识点默写小纸条（PDF版，含答案）", "url": "https://zy.21cnjy.com/25269587", "note": "仅用于参考选择性必修1反应热、速率平衡、电化学等关键空。"},
+    {"name": "学科网 人教版必修第二册同步备课包（含默写小纸条）目录", "url": "https://www.zxxk.com/docpack/3631172.html", "note": "用于核对必修第二册硫、氮、有机等课时默写小纸条的挖空角度。"},
+    {"name": "人教版必修二化学期末必背知识清单（填空默写版）", "url": "https://www.renrendoc.com/paper/525541084.html", "note": "用于补充必修第二册硫、氮、资源环境等高频填空表述，题目为重新表述。"},
+    {"name": "2026-2027学年高中化学必修2一课一背知识清单（人教版）", "url": "https://zy.21cnjy.com/26602062", "note": "用于核对必修第二册氨、硝酸、有机化合物等知识清单的挖空关键词。"},
+    {"name": "【高中化学】新人教版选择性必修2 第2章 分子结构与性质同步知识清单", "url": "http://zy.21cnjy.com/21952577", "note": "用于参考选择性必修2共价键、杂化、分子极性等关键空。"},
+    {"name": "【人教版化学】选修3 知识点默写小纸条（含答案）", "url": "http://zy.21cnjy.com/25282967", "note": "用于参考选择性必修3官能团、卤代烃、醇酚、醛、羧酸酯等关键空。"},
+    {"name": "【人教版化学】选择性必修2 知识点默写小纸条（答案背诵版）", "url": "https://www.renrendoc.com/paper/377121438.html", "note": "用于核对原子结构、分子结构与晶体结构的高频填空。"}
+  ]
+}

@@ -1,0 +1,2518 @@
+{
+  "units": [
+    {
+      "id": "enx-u01",
+      "name": "不规则动词表（高频）",
+      "group": "专项",
+      "order": 1,
+      "desc": "精选高考最常考、最易混的 23 个不规则动词，覆盖 AAA/ABB/ABC 等变化类型，重点区分 lie/lay 与 rise/raise。",
+      "source": "高中英语课标与高考常见考点整理",
+      "items": [
+        {
+          "id": "enx-u01-i01",
+          "title": "write",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "write — wrote — written — writing",
+            "write to sb. 给某人写信；write down 写下；write back 回信",
+            "a letter written in English 一封用英语写的信（过去分词作定语）"
+          ],
+          "note": "过去式 wrote，过去分词 written；written 不能单独作谓语，需与 be/have 等连用。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 write 的过去式和过去分词。",
+              "answer": "wrote; written",
+              "accept": [
+                "wrote; written",
+                "wrote written",
+                "wrote;written",
+                "wrote, written",
+                "wrote,written"
+              ],
+              "normalize": "en",
+              "explain": "write 的过去式为 wrote，过去分词为 written。",
+              "label": "不规则动词"
+            },
+            {
+              "kind": "fixed",
+              "prompt": "The novel ______ (write) by Mo Yan is very popular.",
+              "answer": "written",
+              "accept": [
+                "written"
+              ],
+              "normalize": "en",
+              "explain": "write 与 novel 构成被动关系，用过去分词 written 作定语。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i02",
+          "title": "take",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "take — took — taken — taking",
+            "take up 占据/开始从事；take off 脱下/起飞；take over 接管；take after 像",
+            "It takes/took sb. some time to do sth. 做某事花费某人多少时间"
+          ],
+          "note": "took 是过去式，taken 是过去分词；take 作“花费”时常用 it 作形式主语。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 take 的过去式和过去分词。",
+              "answer": "took; taken",
+              "accept": [
+                "took; taken",
+                "took taken",
+                "took;taken",
+                "took, taken",
+                "took,taken"
+              ],
+              "normalize": "en",
+              "explain": "take 的过去式为 took，过去分词为 taken。",
+              "label": "不规则动词"
+            },
+            {
+              "kind": "fixed",
+              "prompt": "It ______ me two hours to finish the work yesterday. (用 take 的适当形式)",
+              "answer": "took",
+              "accept": [
+                "took"
+              ],
+              "normalize": "en",
+              "explain": "It takes/took sb. some time to do sth.；yesterday 提示用一般过去时，故填 took。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i03",
+          "title": "break",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "break — broke — broken — breaking",
+            "break out 爆发；break down 出故障/分解；break into 闯入；break up 打碎/分手",
+            "break the record 打破纪录；break one's promise 违背诺言"
+          ],
+          "note": "break out 为不及物短语，无被动语态；broke 是过去式，broken 是过去分词。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 break 的过去式和过去分词。",
+              "answer": "broke; broken",
+              "accept": [
+                "broke; broken",
+                "broke broken",
+                "broke;broken",
+                "broke, broken",
+                "broke,broken"
+              ],
+              "normalize": "en",
+              "explain": "break 的过去式为 broke，过去分词为 broken。",
+              "label": "不规则动词"
+            },
+            {
+              "kind": "fixed",
+              "prompt": "A fire ______ (break out) in the village last night.",
+              "answer": "broke out",
+              "accept": [
+                "broke out"
+              ],
+              "normalize": "en",
+              "explain": "last night 提示一般过去时；break out 无被动，用主动语态。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i04",
+          "title": "choose",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "choose — chose — chosen — choosing",
+            "choose to do sth. 选择做某事；choose from/between 从……中选择",
+            "choice n. 选择；make a choice 做出选择"
+          ],
+          "note": "chose 是过去式，chosen 是过去分词；名词形式是 choice，动词 choose 中只有一个 o。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 choose 的过去式和过去分词。",
+              "answer": "chose; chosen",
+              "accept": [
+                "chose; chosen",
+                "chose chosen",
+                "chose;chosen",
+                "chose, chosen",
+                "chose,chosen"
+              ],
+              "normalize": "en",
+              "explain": "choose 的过去式为 chose，过去分词为 chosen。",
+              "label": "不规则动词"
+            },
+            {
+              "kind": "fixed",
+              "prompt": "You have to make a ______ (choose) between the two plans.",
+              "answer": "choice",
+              "accept": [
+                "choice"
+              ],
+              "normalize": "en",
+              "explain": "make a choice 为固定搭配，故填名词 choice。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i05",
+          "title": "lie",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "lie（躺；位于）— lay — lain — lying",
+            "lie in 在于；lie down 躺下；The village lies in the valley.",
+            "说谎义：lie — lied — lied — lying；tell a lie 说谎"
+          ],
+          "note": "lie（躺/位于）的过去式 lay 与 lay（放置）的原形同形；lie（说谎）是规则变化。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 lie（躺）的过去式、过去分词和现在分词。",
+              "answer": "lay; lain; lying",
+              "accept": [
+                "lay; lain; lying",
+                "lay lain lying",
+                "lay;lain;lying",
+                "lay, lain, lying",
+                "lay,lain,lying"
+              ],
+              "normalize": "en",
+              "explain": "lie（躺/位于）的变化为 lie — lay — lain — lying，注意与 lay（放置）区分。",
+              "label": "不规则动词"
+            },
+            {
+              "kind": "self",
+              "prompt": "辨析 lie 的两种含义及变化：躺/位于；说谎。",
+              "answer": "lie（躺；位于）：lie — lay — lain — lying，不及物动词，如 The village lies in the valley.\nlie（说谎）：lie — lied — lied — lying，可作动词，也可作名词，如 tell a lie。\n要点：lie（躺）的过去式 lay 与 lay（放置）的原形同形；lie（说谎）为规则变化。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i06",
+          "title": "lay",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "lay — laid — laid — laying",
+            "lay the table 摆餐桌；lay off 解雇；lay out 摆开/布置",
+            "lay eggs 下蛋（主语通常为鸟、鱼等）"
+          ],
+          "note": "lay 是及物动词，后面要接宾语；lie（躺）是不及物动词，不能直接接宾语。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 lay（放置）的过去式、过去分词和现在分词。",
+              "answer": "laid; laid; laying",
+              "accept": [
+                "laid; laid; laying",
+                "laid laid laying",
+                "laid;laid;laying",
+                "laid, laid, laying",
+                "laid,laid,laying"
+              ],
+              "normalize": "en",
+              "explain": "lay 的变化为 lay — laid — laid — laying，过去式和过去分词都是 laid。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i07",
+          "title": "rise",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "rise — rose — risen — rising",
+            "rise by 增长了……；rise to 上升到……；give rise to 引起/导致",
+            "The sun rises in the east. 太阳从东方升起。"
+          ],
+          "note": "rise 是不及物动词，不接宾语，无被动语态；rose 是过去式，risen 是过去分词。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 rise 的过去式和过去分词。",
+              "answer": "rose; risen",
+              "accept": [
+                "rose; risen",
+                "rose risen",
+                "rose;risen",
+                "rose, risen",
+                "rose,risen"
+              ],
+              "normalize": "en",
+              "explain": "rise 的过去式为 rose，过去分词为 risen；rise 无被动语态。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i08",
+          "title": "raise",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "raise — raised — raised — raising",
+            "raise money 筹款；raise one's hand 举手；raise a question 提出问题",
+            "raise one's voice 提高嗓门；raise awareness of 提高对……的认识"
+          ],
+          "note": "raise 是规则变化，且为及物动词，必须接宾语；rise 是不及物动词，注意区分。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 raise 的过去式和过去分词。",
+              "answer": "raised; raised",
+              "accept": [
+                "raised; raised",
+                "raised raised",
+                "raised;raised",
+                "raised, raised",
+                "raised,raised"
+              ],
+              "normalize": "en",
+              "explain": "raise 为规则动词，过去式和过去分词均为 raised。",
+              "label": "不规则动词"
+            },
+            {
+              "kind": "self",
+              "prompt": "用 rise 和 raise 各写一个句子，并说明用法区别。",
+              "answer": "The sun rises in the east. / Prices have risen sharply.（rise 不及物，无被动）\nHe raised his hand to ask a question. / They raised money for charity.（raise 及物，后接宾语）\n要点：rise 不及物，rise — rose — risen；raise 及物，raise — raised — raised。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i09",
+          "title": "begin",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "begin — began — begun — beginning",
+            "begin with 以……开始；to begin with 首先；begin to do/doing sth. 开始做某事",
+            "beginner n. 初学者"
+          ],
+          "note": "beginning 双写 n；began 是过去式，begun 是过去分词。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 begin 的过去式和过去分词。",
+              "answer": "began; begun",
+              "accept": [
+                "began; begun",
+                "began begun",
+                "began;begun",
+                "began, begun",
+                "began,begun"
+              ],
+              "normalize": "en",
+              "explain": "begin 的过去式为 began，过去分词为 begun；现在分词为 beginning。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i10",
+          "title": "drink",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "drink — drank — drunk — drinking",
+            "drink to 为……干杯；have a drink 喝一杯",
+            "drunk adj. 醉的；drunk driving 酒驾"
+          ],
+          "note": "drank 是过去式，drunk 是过去分词；drunk 还可作形容词。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 drink 的过去式和过去分词。",
+              "answer": "drank; drunk",
+              "accept": [
+                "drank; drunk",
+                "drank drunk",
+                "drank;drunk",
+                "drank, drunk",
+                "drank,drunk"
+              ],
+              "normalize": "en",
+              "explain": "drink 的过去式为 drank，过去分词为 drunk。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i11",
+          "title": "drive",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "drive — drove — driven — driving",
+            "drive sb. crazy/mad 让某人发疯；drive sb. to do sth. 驱使某人做某事",
+            "driven by... 受……驱使（过去分词作状语/定语）"
+          ],
+          "note": "drove 是过去式，driven 是过去分词；driving 可作名词“驾驶”或形容词“起推动作用的”。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 drive 的过去式和过去分词。",
+              "answer": "drove; driven",
+              "accept": [
+                "drove; driven",
+                "drove driven",
+                "drove;driven",
+                "drove, driven",
+                "drove,driven"
+              ],
+              "normalize": "en",
+              "explain": "drive 的过去式为 drove，过去分词为 driven。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i12",
+          "title": "give",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "give — gave — given — giving",
+            "give up 放弃；give in 屈服；give out 分发/耗尽；give away 赠送/泄露",
+            "give rise to 引起；give way to 让路/让步"
+          ],
+          "note": "given 还可作介词“考虑到”：Given the bad weather, we stayed at home.",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 give 的过去式和过去分词。",
+              "answer": "gave; given",
+              "accept": [
+                "gave; given",
+                "gave given",
+                "gave;given",
+                "gave, given",
+                "gave,given"
+              ],
+              "normalize": "en",
+              "explain": "give 的过去式为 gave，过去分词为 given。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i13",
+          "title": "see",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "see — saw — seen — seeing",
+            "see sb. do/doing/done 看见某人做/正在做/被做",
+            "see to it that... 确保……；as seen in the picture 如图所示"
+          ],
+          "note": "saw 是过去式，seen 是过去分词；see sb. do sth. 变被动为 be seen to do sth.。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 see 的过去式和过去分词。",
+              "answer": "saw; seen",
+              "accept": [
+                "saw; seen",
+                "saw seen",
+                "saw;seen",
+                "saw, seen",
+                "saw,seen"
+              ],
+              "normalize": "en",
+              "explain": "see 的过去式为 saw，过去分词为 seen。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i14",
+          "title": "fall",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "fall — fell — fallen — falling",
+            "fall ill/asleep 生病/睡着；fall behind 落后；fall in love with 爱上",
+            "fallen leaves 落叶（过去分词作定语）"
+          ],
+          "note": "fell 是 fall 的过去式，feel 的过去式是 felt，不要混淆。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 fall 的过去式和过去分词。",
+              "answer": "fell; fallen",
+              "accept": [
+                "fell; fallen",
+                "fell fallen",
+                "fell;fallen",
+                "fell, fallen",
+                "fell,fallen"
+              ],
+              "normalize": "en",
+              "explain": "fall 的过去式为 fell，过去分词为 fallen。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i15",
+          "title": "grow",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "grow — grew — grown — growing",
+            "grow up 长大；grow into 长成；grow out of 因长大而不再适合",
+            "grow 可作系动词，意为“逐渐变得”：It grew dark."
+          ],
+          "note": "grew 是过去式，grown 是过去分词；grown-up 可作名词“成年人”。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 grow 的过去式和过去分词。",
+              "answer": "grew; grown",
+              "accept": [
+                "grew; grown",
+                "grew grown",
+                "grew;grown",
+                "grew, grown",
+                "grew,grown"
+              ],
+              "normalize": "en",
+              "explain": "grow 的过去式为 grew，过去分词为 grown。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i16",
+          "title": "forget",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "forget — forgot — forgotten — forgetting",
+            "forget to do sth. 忘记要做某事；forget doing sth. 忘记做过某事",
+            "forget about 忘记；forgetful adj. 健忘的"
+          ],
+          "note": "forgot 是过去式，forgotten 是过去分词；forget 的过去分词不能写成 forgot。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 forget 的过去式和过去分词。",
+              "answer": "forgot; forgotten",
+              "accept": [
+                "forgot; forgotten",
+                "forgot forgotten",
+                "forgot;forgotten",
+                "forgot, forgotten",
+                "forgot,forgotten"
+              ],
+              "normalize": "en",
+              "explain": "forget 的过去式为 forgot，过去分词为 forgotten。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i17",
+          "title": "cost",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "cost — cost — cost — costing",
+            "sth. costs sb. some money 某物花费某人多少钱",
+            "at the cost of 以……为代价；the cost of living 生活费用"
+          ],
+          "note": "cost 的主语通常是物，不用于被动语态；人作主语“花费”常用 spend，时间作主语常用 take。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "The new bike ______ (cost) him 500 yuan last week.",
+              "answer": "cost",
+              "accept": [
+                "cost"
+              ],
+              "normalize": "en",
+              "explain": "cost 的过去式仍为 cost；主语是物，不用于被动语态。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i18",
+          "title": "cut",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "cut — cut — cut — cutting",
+            "cut down 砍倒/削减；cut off 切断；cut up 切碎；cut out 剪下/删除",
+            "a cut in price 降价"
+          ],
+          "note": "cutting 双写 t；cut 的三种形式同形。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 cut 的过去式和过去分词。",
+              "answer": "cut; cut",
+              "accept": [
+                "cut; cut",
+                "cut cut",
+                "cut;cut",
+                "cut, cut",
+                "cut,cut"
+              ],
+              "normalize": "en",
+              "explain": "cut 的过去式和过去分词均为 cut，现在分词为 cutting。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i19",
+          "title": "read",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "read — read — read — reading",
+            "read aloud 朗读；read through 通读；read about 读到关于……",
+            "reader n. 读者；readable adj. 可读的"
+          ],
+          "note": "拼写不变，原形读 /riːd/，过去式和过去分词读 /red/。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 read 的过去式和过去分词（注意拼写与读音）。",
+              "answer": "read; read",
+              "accept": [
+                "read; read",
+                "read read",
+                "read;read",
+                "read, read",
+                "read,read"
+              ],
+              "normalize": "en",
+              "explain": "read 的过去式和过去分词拼写仍为 read，但读音为 /red/。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i20",
+          "title": "spend",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "spend — spent — spent — spending",
+            "spend time/money on sth. / (in) doing sth.",
+            "spend time with sb. 和某人共度时光"
+          ],
+          "note": "spend 的主语通常是人；cost 的主语通常是物；take 常用 it 作形式主语。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 spend 的过去式和过去分词。",
+              "answer": "spent; spent",
+              "accept": [
+                "spent; spent",
+                "spent spent",
+                "spent;spent",
+                "spent, spent",
+                "spent,spent"
+              ],
+              "normalize": "en",
+              "explain": "spend 的过去式和过去分词均为 spent。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i21",
+          "title": "buy",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "buy — bought — bought — buying",
+            "buy sth. for sb. = buy sb. sth. 给某人买某物",
+            "buy out 买下；buy into 相信"
+          ],
+          "note": "bought 是过去式和过去分词，不要写成 buyed。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 buy 的过去式和过去分词。",
+              "answer": "bought; bought",
+              "accept": [
+                "bought; bought",
+                "bought bought",
+                "bought;bought",
+                "bought, bought",
+                "bought,bought"
+              ],
+              "normalize": "en",
+              "explain": "buy 的过去式和过去分词均为 bought。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i22",
+          "title": "teach",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "teach — taught — taught — teaching",
+            "teach sb. sth. / teach sb. to do sth. 教某人（做）某事",
+            "teach oneself 自学；teach a lesson 给……一个教训"
+          ],
+          "note": "taught 是过去式和过去分词；teach 的名词是 teacher。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 teach 的过去式和过去分词。",
+              "answer": "taught; taught",
+              "accept": [
+                "taught; taught",
+                "taught taught",
+                "taught;taught",
+                "taught, taught",
+                "taught,taught"
+              ],
+              "normalize": "en",
+              "explain": "teach 的过去式和过去分词均为 taught。",
+              "label": "不规则动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u01-i23",
+          "title": "come",
+          "tags": [
+            "不规则动词"
+          ],
+          "study": [
+            "come — came — come — coming",
+            "come up with 想出；come up 被提出；come across 偶遇；come about 发生",
+            "come true 实现；come to an end 结束；When it comes to... 谈到……"
+          ],
+          "note": "come 的过去分词与原形同形；came 是过去式。",
+          "source": "高中英语词汇与语法整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "写出 come 的过去式和过去分词。",
+              "answer": "came; come",
+              "accept": [
+                "came; come",
+                "came come",
+                "came;come",
+                "came, come",
+                "came,come"
+              ],
+              "normalize": "en",
+              "explain": "come 的过去式为 came，过去分词仍为 come。",
+              "label": "不规则动词"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enx-u02",
+      "name": "高频短语与固定搭配",
+      "group": "专项",
+      "order": 2,
+      "desc": "覆盖高考常考的动词短语、介词短语与名词搭配，重点辨析形近短语和 to 后接 doing 的结构。",
+      "source": "高考英语高频短语与固定搭配整理",
+      "items": [
+        {
+          "id": "enx-u02-i01",
+          "title": "take up",
+          "tags": [
+            "动词短语"
+          ],
+          "study": [
+            "take up 占据（时间/空间）；开始从事（爱好、职业）；拿起",
+            "take up a hobby 开始培养爱好；take up much space 占据很多空间",
+            "辨析：take off 脱下/起飞；take over 接管；take in 吸收/理解；take after 长相像"
+          ],
+          "note": "take up 中 up 是副词，代词作宾语时放中间：take it up；后接名词或动名词。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "She decided to ______ painting after she retired. (用 take 的短语)",
+              "answer": "take up",
+              "accept": [
+                "take up",
+                "takeup"
+              ],
+              "normalize": "en",
+              "explain": "take up 在此表示“开始从事（爱好）”，decide to 后接动词原形。",
+              "label": "动词短语"
+            },
+            {
+              "kind": "fixed",
+              "prompt": "take up 在 take up much space 中的意思是？",
+              "answer": "占据；占用",
+              "accept": [
+                "占据",
+                "占用",
+                "占据；占用",
+                "占据/占用",
+                "占"
+              ],
+              "normalize": "zh",
+              "explain": "take up 在此表示“占据（空间）”。",
+              "label": "动词短语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i02",
+          "title": "break down",
+          "tags": [
+            "动词短语",
+            "短语辨析"
+          ],
+          "study": [
+            "break down 出故障；分解；身体垮掉；（谈判）失败",
+            "break out 爆发；break in 闯入/插话；break up 打碎/分手/解散",
+            "break into 闯入；break through 突破"
+          ],
+          "note": "break out 不及物，无被动；break down 可用于机器、身体、谈判等。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "The car ______ on the way to the airport, so we missed the flight.",
+              "answer": "broke down",
+              "accept": [
+                "broke down",
+                "brokedown"
+              ],
+              "normalize": "en",
+              "explain": "由 missed 可知用一般过去时；break down 表示“出故障”。",
+              "label": "动词短语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i03",
+          "title": "break out",
+          "tags": [
+            "动词短语",
+            "短语辨析"
+          ],
+          "study": [
+            "break out （战争、火灾、疾病等）突然爆发",
+            "break out 是不及物短语，无被动语态：A fire broke out last night.",
+            "易混：break into 闯入；break through 突破；break away from 脱离"
+          ],
+          "note": "不能说 was broken out；后常接 in/at + 地点。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "A fire ______ (break out) in the building last night.",
+              "answer": "broke out",
+              "accept": [
+                "broke out"
+              ],
+              "normalize": "en",
+              "explain": "last night 表过去；break out 无被动，用主动语态。",
+              "label": "动词短语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i04",
+          "title": "come up with",
+          "tags": [
+            "动词短语"
+          ],
+          "study": [
+            "come up with 想出（主意、计划、答案）；提出",
+            "come up 被提出；发生；走近；come across 偶遇；come about 发生",
+            "come up with 的主语通常是人，宾语是 idea/plan/solution 等"
+          ],
+          "note": "come up 不及物，物作主语；come up with 及物，人作主语。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "Finally, he ______ a good solution to the problem.",
+              "answer": "came up with",
+              "accept": [
+                "came up with",
+                "came upwith"
+              ],
+              "normalize": "en",
+              "explain": "由 Finally 和语境可知用一般过去时；come up with 表示“想出”。",
+              "label": "动词短语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i05",
+          "title": "put up with",
+          "tags": [
+            "动词短语"
+          ],
+          "study": [
+            "put up with 忍受；容忍",
+            "put up 搭起；张贴；提高（价格）；提供住宿",
+            "put off 推迟；put out 扑灭；put away 收好；put on 穿上/上演"
+          ],
+          "note": "put up with 常与 can't/couldn't 连用。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "I can't ______ the noise any longer. (用 put 的短语)",
+              "answer": "put up with",
+              "accept": [
+                "put up with",
+                "put upwith"
+              ],
+              "normalize": "en",
+              "explain": "can't put up with 表示“无法忍受”。",
+              "label": "动词短语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i06",
+          "title": "look forward to",
+          "tags": [
+            "动词短语",
+            "介词to"
+          ],
+          "study": [
+            "look forward to 期待；盼望，to 是介词，后接名词/代词/动名词",
+            "look forward to hearing from you 期待你的来信",
+            "look up to 尊敬；look down on/upon 轻视；look into 调查"
+          ],
+          "note": "to 后不能接动词原形；hear from sb. 收到某人来信。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "We are looking forward to ______ (hear) from you soon.",
+              "answer": "hearing",
+              "accept": [
+                "hearing"
+              ],
+              "normalize": "en",
+              "explain": "look forward to 中 to 是介词，后接动名词 hearing。",
+              "label": "动词短语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i07",
+          "title": "be used to",
+          "tags": [
+            "固定搭配",
+            "介词to"
+          ],
+          "study": [
+            "be used to (doing) sth. 习惯于；to 是介词",
+            "used to do sth. 过去常常做（现在已不做）",
+            "be used to do sth. 被用来做（被动）；be used for doing"
+          ],
+          "note": "be/get used to 中 to 后接动名词；used to do 中 to 后接动词原形。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "He ______ getting up early now. (用 be used to 的适当形式)",
+              "answer": "is used to",
+              "accept": [
+                "is used to",
+                "gets used to"
+              ],
+              "normalize": "en",
+              "explain": "be used to doing 表示“习惯于”；主语 He 用 is。",
+              "label": "固定搭配"
+            },
+            {
+              "kind": "self",
+              "prompt": "辨析 be used to doing、used to do、be used to do 三种结构。",
+              "answer": "be used to doing sth. 习惯于做某事：He is used to getting up early.\nused to do sth. 过去常常做某事（现在不做了）：He used to get up early.\nbe used to do sth. 被用来做某事：The knife is used to cut bread.\n要点：be used to 中 to 是介词，接 doing；be used to do 是被动结构，接动词原形。",
+              "label": "固定搭配"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i08",
+          "title": "make sense",
+          "tags": [
+            "固定搭配"
+          ],
+          "study": [
+            "make sense 有道理；讲得通；有意义",
+            "make sense of 理解；弄懂",
+            "It makes no sense to do sth. 做某事没有意义"
+          ],
+          "note": "主语通常是事物；What you said makes sense. 你说得有道理。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "What you said ______ ______; I agree with you.",
+              "answer": "makes sense",
+              "accept": [
+                "makes sense",
+                "makessense"
+              ],
+              "normalize": "en",
+              "explain": "主语 What you said 视为单数，用 makes；make sense 表示“有道理”。",
+              "label": "固定搭配"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i09",
+          "title": "account for",
+          "tags": [
+            "动词短语"
+          ],
+          "study": [
+            "account for 解释；说明；（数量/比例上）占",
+            "account for 30% of the total 占总数的 30%",
+            "on account of 由于；take...into account 把……考虑在内"
+          ],
+          "note": "account for 中 for 是介词；表“占”时常用比例作宾语。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "Women ______ about 60% of the workforce in this company.",
+              "answer": "account for",
+              "accept": [
+                "account for",
+                "accountfor"
+              ],
+              "normalize": "en",
+              "explain": "表示“占（比例）”，主语 Women 为复数，用 account for。",
+              "label": "动词短语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i10",
+          "title": "contribute to",
+          "tags": [
+            "动词短语",
+            "介词to"
+          ],
+          "study": [
+            "contribute to 有助于；促成；导致；向……捐献",
+            "to 是介词，后接名词/动名词：contribute to solving the problem",
+            "contribution n. 贡献；make a contribution to"
+          ],
+          "note": "contribute to 表“导致”时可用于不好结果，表“有助于”时用于积极结果；to 后接 doing。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "Reading English newspapers every day can ______ improving your vocabulary.",
+              "answer": "contribute to",
+              "accept": [
+                "contribute to"
+              ],
+              "normalize": "en",
+              "explain": "contribute to doing sth. 表示“有助于做某事”。",
+              "label": "动词短语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i11",
+          "title": "attach importance to",
+          "tags": [
+            "动词短语",
+            "介词to"
+          ],
+          "study": [
+            "attach great importance to (doing) sth. 非常重视",
+            "attach...to... 把……附在/贴在……上；attach significance to 重视",
+            "to 是介词，后接名词或动名词"
+          ],
+          "note": "importance 前可加 great/much/particular；被动：Great importance is attached to...。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "We should attach great importance to ______ (protect) the environment.",
+              "answer": "protecting",
+              "accept": [
+                "protecting"
+              ],
+              "normalize": "en",
+              "explain": "attach importance to 中 to 是介词，后接动名词 protecting。",
+              "label": "动词短语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i12",
+          "title": "play an important role in",
+          "tags": [
+            "动词短语",
+            "写作句型"
+          ],
+          "study": [
+            "play an important role/part in (doing) sth. 在……中起重要作用",
+            "role 可换为 part；in 后接名词或动名词",
+            "Women play an important role in social development."
+          ],
+          "note": "role 前可用 leading/key/vital 等形容词。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "self",
+              "prompt": "翻译：在保护环境中，每个人都起着重要作用。",
+              "answer": "Everyone plays an important role in protecting the environment.\n要点：\n1. play an important role/part in 表示“在……中起重要作用”。\n2. in 是介词，后接动名词 protecting。\n3. 主语 everyone 为单数，谓语用 plays。",
+              "label": "书面表达"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i13",
+          "title": "make a difference to",
+          "tags": [
+            "固定搭配",
+            "名词搭配"
+          ],
+          "study": [
+            "make a difference to 对……有影响；对……起作用",
+            "make no difference to 对……没有影响；It makes no difference whether...",
+            "difference 可加 big/great/real 等修饰"
+          ],
+          "note": "to 是介词，后接名词、代词或动名词。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "Your support has made a big difference ______ our project.",
+              "answer": "to",
+              "accept": [
+                "to"
+              ],
+              "normalize": "en",
+              "explain": "make a difference to 表示“对……有影响”，to 是介词。",
+              "label": "固定搭配"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i14",
+          "title": "have an impact on",
+          "tags": [
+            "固定搭配",
+            "名词搭配"
+          ],
+          "study": [
+            "have an impact/effect/influence on 对……有影响",
+            "impact 也可作动词：impact on；have a positive/negative impact on",
+            "同义表达：make a difference to；play a role in"
+          ],
+          "note": "impact 后接 on；influence 也常接 on/upon。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "self",
+              "prompt": "翻译：人工智能对教育产生了深远影响。",
+              "answer": "Artificial intelligence has a profound impact on education.\n要点：\n1. have an impact on 表示“对……有影响”，impact 后接介词 on。\n2. 可用 profound/great/far-reaching 等形容词修饰 impact。\n3. 时态可用一般现在时 has；若强调已经产生的影响，也可用现在完成时 has had。",
+              "label": "书面表达"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i15",
+          "title": "run out of / run out",
+          "tags": [
+            "动词短语",
+            "短语辨析"
+          ],
+          "study": [
+            "run out of 用完；耗尽（及物，主语是人/机构，后接宾语）",
+            "run out 用完；耗尽（不及物，主语是时间、食物、钱等物，无被动）",
+            "We have run out of paper. = Our paper has run out."
+          ],
+          "note": "区分主语：人用 run out of + 物；物作主语用 run out。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "Our paper ______. Could you give us some?",
+              "answer": "has run out",
+              "accept": [
+                "has run out",
+                "ran out",
+                "is running out"
+              ],
+              "normalize": "en",
+              "explain": "paper 作主语，run out 不及物；现在完成时 has run out 表示“已经用完”。",
+              "label": "动词短语"
+            },
+            {
+              "kind": "fixed",
+              "prompt": "We ______ paper. Could you give us some?",
+              "answer": "have run out of",
+              "accept": [
+                "have run out of",
+                "ran out of"
+              ],
+              "normalize": "en",
+              "explain": "主语是 we，run out of 及物，后接宾语 paper。",
+              "label": "动词短语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i16",
+          "title": "live up to",
+          "tags": [
+            "动词短语"
+          ],
+          "study": [
+            "live up to 不辜负（期望）；达到（标准）；符合",
+            "live up to one's expectations 不辜负某人的期望",
+            "live on 靠……生活；live through 经历；live with 忍受"
+          ],
+          "note": "to 是介词，后接名词或代词。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "She worked hard and finally ______ her parents' expectations.",
+              "answer": "lived up to",
+              "accept": [
+                "lived up to",
+                "lived upto"
+              ],
+              "normalize": "en",
+              "explain": "live up to 表示“不辜负”，由 worked 可知用一般过去时 lived up to。",
+              "label": "动词短语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i17",
+          "title": "go through",
+          "tags": [
+            "动词短语"
+          ],
+          "study": [
+            "go through 经历（困难、变化）；仔细检查；通过",
+            "go through a painful period 经历一段痛苦时期；go through the files 仔细检查文件",
+            "go over 复习；go against 违背；go ahead 开始/请便"
+          ],
+          "note": "go through 表“检查”时可直接接宾语；表“经历”时常用 go through + 抽象名词。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "The country has ______ many great changes in the past decades.",
+              "answer": "gone through",
+              "accept": [
+                "gone through",
+                "gonethrough"
+              ],
+              "normalize": "en",
+              "explain": "has + 过去分词；go through 表示“经历”。",
+              "label": "动词短语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i18",
+          "title": "make up for",
+          "tags": [
+            "动词短语",
+            "短语辨析"
+          ],
+          "study": [
+            "make up for 弥补；补偿",
+            "make up 编造；组成；化妆；和解；be made up of 由……组成",
+            "make up for the lost time 补回失去的时间"
+          ],
+          "note": "make up for 中 for 不可省；be made up of 表示部分组成整体。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "He worked extra hours to ______ the time he had lost.",
+              "answer": "make up for",
+              "accept": [
+                "make up for",
+                "make upfor"
+              ],
+              "normalize": "en",
+              "explain": "make up for 表示“弥补”，to 后接动词原形。",
+              "label": "动词短语"
+            },
+            {
+              "kind": "fixed",
+              "prompt": "The team ______ ten players.",
+              "answer": "is made up of",
+              "accept": [
+                "is made up of",
+                "consists of",
+                "is composed of"
+              ],
+              "normalize": "en",
+              "explain": "be made up of / consist of 表示“由……组成”；team 视为整体，谓语用单数。",
+              "label": "动词短语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i19",
+          "title": "in terms of",
+          "tags": [
+            "介词短语"
+          ],
+          "study": [
+            "in terms of 就……而言；从……方面来说",
+            "in the long/short term 从长远/短期看；be on good terms with 与……关系好",
+            "In terms of price, this laptop is a good choice."
+          ],
+          "note": "terms 常用复数；in terms of 后接名词或动名词。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "______ quality, this product is the best in the market.",
+              "answer": "In terms of",
+              "accept": [
+                "In terms of",
+                "in terms of"
+              ],
+              "normalize": "en",
+              "explain": "in terms of 表示“就……而言”；句首首字母大写。",
+              "label": "介词短语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i20",
+          "title": "on behalf of",
+          "tags": [
+            "介词短语",
+            "写作句型"
+          ],
+          "study": [
+            "on behalf of 代表（某人/某组织）",
+            "On behalf of all the students, I would like to express our thanks to you.",
+            "同义：represent（动词）；behalf 常用于写作开头"
+          ],
+          "note": "on behalf of sb. 是介词短语，常位于句首作状语。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "______ our class, I'd like to invite you to the party.",
+              "answer": "On behalf of",
+              "accept": [
+                "On behalf of",
+                "on behalf of"
+              ],
+              "normalize": "en",
+              "explain": "on behalf of 表示“代表”，常位于句首。",
+              "label": "介词短语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i21",
+          "title": "in case of",
+          "tags": [
+            "介词短语",
+            "短语辨析"
+          ],
+          "study": [
+            "in case of 万一；如果发生（后接名词/代词/动名词）",
+            "in case 以防；万一（后接从句，从句常用 should do 或一般现在时）",
+            "in this/that case 如果这样/那样的话；in any case 无论如何"
+          ],
+          "note": "in case of + 名词/doing；in case + 句子；in case 从句不用 will。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "______ fire, call 119 immediately.",
+              "answer": "In case of",
+              "accept": [
+                "In case of",
+                "in case of"
+              ],
+              "normalize": "en",
+              "explain": "in case of + 名词，表示“万一发生”。",
+              "label": "介词短语"
+            },
+            {
+              "kind": "self",
+              "prompt": "辨析 in case of 与 in case 的用法。",
+              "answer": "in case of + 名词/代词/动名词：In case of fire, call 119.\nin case + 从句（常用一般现在时或 should do）：Take an umbrella in case it rains.\n要点：in case of 后不能接句子；in case 后接句子，且从句不用 will。",
+              "label": "介词短语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i22",
+          "title": "despite / in spite of",
+          "tags": [
+            "介词短语"
+          ],
+          "study": [
+            "despite = in spite of 尽管；虽然，后接名词、代词或动名词",
+            "although/though 后接句子；despite the fact that + 句子",
+            "Despite the heavy rain, we went on with the match."
+          ],
+          "note": "despite 后不能直接接句子，也不能接 of；in spite of 后也不能接句子。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "Despite ______ (feel) tired, he kept working.",
+              "answer": "feeling",
+              "accept": [
+                "feeling"
+              ],
+              "normalize": "en",
+              "explain": "despite 后接动名词，此处 feel 与 he 是主动关系，用 feeling。",
+              "label": "介词短语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i23",
+          "title": "in addition to / apart from",
+          "tags": [
+            "介词短语",
+            "短语辨析"
+          ],
+          "study": [
+            "in addition to 除……之外（还），后接名词/动名词，强调“另外还有”",
+            "besides 除……之外（还）；except 除……之外（不包括）；except for 除……之外（整体中的瑕疵）",
+            "apart from 既可表“除……之外（还）”，也可表“除……之外（不包括）”，视语境而定"
+          ],
+          "note": "in addition to 后接 doing；in addition 是副词，单独使用表“此外”。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "______ English, she also speaks French.",
+              "answer": "In addition to",
+              "accept": [
+                "In addition to",
+                "in addition to"
+              ],
+              "normalize": "en",
+              "explain": "in addition to 表示“除……之外（还）”；句首首字母大写。",
+              "label": "介词短语"
+            },
+            {
+              "kind": "self",
+              "prompt": "辨析 besides、except、except for 的用法。",
+              "answer": "besides 表示“除……之外（还）”，包括后者：Besides English, she speaks French.\nexcept 表示“除……之外（不包括）”，用于同类事物：All the students went there except Tom.\nexcept for 表示“除……之外”，用于整体中的细节修正：The composition is good except for a few spelling mistakes.\n要点：besides 表“另外还有”；except 表“排除”；except for 后常接与整体不同类的细节。",
+              "label": "介词短语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u02-i24",
+          "title": "have difficulty (in) doing",
+          "tags": [
+            "固定搭配"
+          ],
+          "study": [
+            "have difficulty/trouble (in) doing sth. 做某事有困难",
+            "have difficulty with sth. 在某方面有困难",
+            "There is some difficulty in doing sth. 做某事有困难"
+          ],
+          "note": "in 可省略，后面必须用动名词；difficulty 通常不可数，a difficulty 可表示“一件难事”。",
+          "source": "高考英语高频短语与固定搭配整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "He had great difficulty ______ (communicate) with the locals at first.",
+              "answer": "communicating",
+              "accept": [
+                "communicating"
+              ],
+              "normalize": "en",
+              "explain": "have difficulty (in) doing sth.，in 可省略，后接动名词。",
+              "label": "固定搭配"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enx-u03",
+      "name": "语法易错点",
+      "group": "专项",
+      "order": 3,
+      "desc": "聚焦高考语法填空与写作中的高频易错点：时态、非谓语、定语从句、虚拟语气、主谓一致、倒装、情态动词和冠词。",
+      "source": "高中英语语法易错点整理",
+      "items": [
+        {
+          "id": "enx-u03-i01",
+          "title": "一般过去时与现在完成时",
+          "tags": [
+            "时态"
+          ],
+          "study": [
+            "一般过去时表示过去某时发生的动作或存在的状态，常与 yesterday、last week、in 2019、... ago 等连用。",
+            "现在完成时表示过去发生的动作对现在造成的影响，或从过去持续到现在的动作/状态，常与 since、for、so far、already、yet、recently 等连用。",
+            "since + 时间点/过去时从句；for + 时间段；瞬间动词的完成时不能与 for/since 时间段连用。"
+          ],
+          "note": "看到具体过去时间用一般过去时；看到 since/for/so far/over the past years 常用现在完成时。",
+          "source": "高中英语语法易错点整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "He ______ (live) in Beijing since 2018.",
+              "answer": "has lived",
+              "accept": [
+                "has lived",
+                "has been living"
+              ],
+              "normalize": "en",
+              "explain": "since 2018 表示持续到现在，用现在完成时；has lived 与 has been living 均可。",
+              "label": "时态"
+            },
+            {
+              "kind": "self",
+              "prompt": "改错并说明理由：I have seen him yesterday.",
+              "answer": "改为：I saw him yesterday.\n要点：yesterday 是具体过去时间，只用一般过去时；现在完成时不与 yesterday、last week、... ago 等具体过去时间连用。",
+              "label": "时态"
+            }
+          ]
+        },
+        {
+          "id": "enx-u03-i02",
+          "title": "过去完成时",
+          "tags": [
+            "时态"
+          ],
+          "study": [
+            "had done 表示“过去的过去”，即一个过去动作发生在另一个过去动作之前。",
+            "常与 by the time、before、after、when 等连用：By the time we arrived, the film had started.",
+            "by + 过去时间，主句用过去完成时；hardly/scarcely...when... 句型中主句用过去完成时并倒装。"
+          ],
+          "note": "两个过去动作比较先后，先发生的用过去完成时；by the end of last term 用过去完成时。",
+          "source": "高中英语语法易错点整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "By the time we got to the cinema, the film ______ (begin).",
+              "answer": "had begun",
+              "accept": [
+                "had begun",
+                "had already begun"
+              ],
+              "normalize": "en",
+              "explain": "电影开始发生在“我们到达”之前，用过去完成时。",
+              "label": "时态"
+            }
+          ]
+        },
+        {
+          "id": "enx-u03-i03",
+          "title": "主将从现",
+          "tags": [
+            "时态",
+            "状语从句"
+          ],
+          "study": [
+            "if、unless、when、as soon as、until、before、after 等引导时间/条件状语从句时，主句用一般将来时，从句用一般现在时表将来。",
+            "主句也可以是祈使句或含情态动词的句子：Don't leave until he comes back.",
+            "if 引导宾语从句（“是否”）时，根据实际时间用时态，不遵循主将从现。"
+          ],
+          "note": "从句中不能用 will 表将来；unless = if...not。",
+          "source": "高中英语语法易错点整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "I will call you as soon as I ______ (arrive) at the hotel.",
+              "answer": "arrive",
+              "accept": [
+                "arrive"
+              ],
+              "normalize": "en",
+              "explain": "as soon as 引导时间状语从句，主将从现。",
+              "label": "时态"
+            },
+            {
+              "kind": "fixed",
+              "prompt": "We won't start the meeting until everyone ______ (come).",
+              "answer": "comes",
+              "accept": [
+                "comes"
+              ],
+              "normalize": "en",
+              "explain": "until 引导时间状语从句，主句用一般将来时，从句用一般现在时。",
+              "label": "时态"
+            }
+          ]
+        },
+        {
+          "id": "enx-u03-i04",
+          "title": "被动语态",
+          "tags": [
+            "被动语态"
+          ],
+          "study": [
+            "被动语态基本结构为 be + done，时态通过 be 体现：is done、was done、has been done、will be done。",
+            "情态动词被动：can/must/should be done；不定式被动：to be done。",
+            "短语动词变被动时保留介词/副词：The baby is taken care of by her mother. / The child is well looked after."
+          ],
+          "note": "happen、take place、break out、run out 等不及物动词或短语无被动；使役动词变被动要还原 to：be made to do。",
+          "source": "高中英语语法易错点整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "A lot of trees ______ (plant) in our city every year.",
+              "answer": "are planted",
+              "accept": [
+                "are planted"
+              ],
+              "normalize": "en",
+              "explain": "every year 表经常，主语 trees 为复数，用一般现在时被动 are planted。",
+              "label": "被动语态"
+            },
+            {
+              "kind": "self",
+              "prompt": "改错：Great changes have been taken place in my hometown.",
+              "answer": "改为：Great changes have taken place in my hometown.\n要点：take place 不及物，无被动语态；have taken place 构成现在完成时。",
+              "label": "被动语态"
+            }
+          ]
+        },
+        {
+          "id": "enx-u03-i05",
+          "title": "非谓语动词作状语",
+          "tags": [
+            "非谓语"
+          ],
+          "study": [
+            "doing 作状语表主动、进行，与句子主语构成主动关系；done 表被动、完成，与主语构成被动关系。",
+            "Seeing the teacher, the students stopped talking. / Seen from the hill, the city looks beautiful.",
+            "非谓语作状语时，句子主语就是它的逻辑主语；主语不一致时用独立主格：Weather permitting, we will go hiking."
+          ],
+          "note": "先找句子主语，再判断主动/被动及动作先后；Having done 表动作先于谓语发生。",
+          "source": "高中英语语法易错点整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "______ (see) from the top of the hill, the city looks beautiful.",
+              "answer": "Seen",
+              "accept": [
+                "Seen",
+                "seen"
+              ],
+              "normalize": "en",
+              "explain": "city 与 see 是被动关系，用过去分词作状语。",
+              "label": "非谓语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u03-i06",
+          "title": "非谓语动词作定语",
+          "tags": [
+            "非谓语"
+          ],
+          "study": [
+            "doing 作定语表主动、进行；done 作定语表被动、完成；to do 作定语表将来。",
+            "the meeting held yesterday 昨天举行的会议；the meeting being held now 正在举行的会议；the meeting to be held tomorrow 明天要举行的会议。",
+            "first/last/best/only + to do；序数词/最高级修饰的名词后常用不定式作定语。"
+          ],
+          "note": "先判断被修饰名词与非谓语的关系：主动用 doing，被动用 done，将来用 to do。",
+          "source": "高中英语语法易错点整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "The building ______ (build) now will be used as a library.",
+              "answer": "being built",
+              "accept": [
+                "being built"
+              ],
+              "normalize": "en",
+              "explain": "now 提示正在进行，building 与 build 是被动关系，用 being built。",
+              "label": "非谓语"
+            },
+            {
+              "kind": "fixed",
+              "prompt": "He is always the first ______ (arrive) at school.",
+              "answer": "to arrive",
+              "accept": [
+                "to arrive"
+              ],
+              "normalize": "en",
+              "explain": "序数词 the first 后常用不定式作定语。",
+              "label": "非谓语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u03-i07",
+          "title": "非谓语动词作宾语",
+          "tags": [
+            "非谓语"
+          ],
+          "study": [
+            "remember/forget/regret + to do 表示动作尚未发生；+ doing 表示动作已发生。",
+            "stop to do 停下来去做另一件事；stop doing 停止正在做的事；try to do 努力做；try doing 尝试做。",
+            "mean to do 打算做；mean doing 意味着做；need/want/require doing = need/want/require to be done。"
+          ],
+          "note": "根据动作与谓语的先后关系判断：to do 多表将来/目的，doing 多表已发生/泛指。",
+          "source": "高中英语语法易错点整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "He stopped ______ (have) a rest because he felt tired.",
+              "answer": "to have",
+              "accept": [
+                "to have"
+              ],
+              "normalize": "en",
+              "explain": "stop to do 表示停下来去做另一件事，此处指停下来去休息。",
+              "label": "非谓语"
+            },
+            {
+              "kind": "self",
+              "prompt": "用 stop doing 和 stop to do 各写一个句子，并说明区别。",
+              "answer": "The students stopped talking when the teacher came in.（停止正在做的事）\nHe stopped to talk to me on his way home.（停下来去做另一件事）\n要点：stop doing 表停止正在进行的动作；stop to do 表停下现有动作去做另一件事。",
+              "label": "非谓语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u03-i08",
+          "title": "不定式作宾语补足语",
+          "tags": [
+            "非谓语"
+          ],
+          "study": [
+            "make/let/have/see/hear/watch/notice + 宾语 + do，表示主动、全过程，to 省略；help sb. (to) do 中 to 可省。",
+            "变为被动语态时，make/see/hear 等后的 to 要还原：be made to do, be seen to do。",
+            "have/get sth. done 表示请别人做某事或某事被完成；have sb. do 表示让某人做某事。"
+          ],
+          "note": "感官动词后接 do 表全过程，接 doing 表正在进行；接 done 表被动完成。",
+          "source": "高中英语语法易错点整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "The workers were made ______ (work) for twelve hours a day.",
+              "answer": "to work",
+              "accept": [
+                "to work"
+              ],
+              "normalize": "en",
+              "explain": "make sb. do 变被动后还原 to，即 be made to do。",
+              "label": "非谓语"
+            },
+            {
+              "kind": "self",
+              "prompt": "改错：He was seen enter the room by us.",
+              "answer": "改为：He was seen to enter the room by us.\n要点：see sb. do sth. 变被动为 be seen to do sth.，to 不能省略。",
+              "label": "非谓语"
+            }
+          ]
+        },
+        {
+          "id": "enx-u03-i09",
+          "title": "定语从句：关系代词",
+          "tags": [
+            "定语从句"
+          ],
+          "study": [
+            "先行词指人用 who/whom/that，指物用 which/that；在从句中作宾语时可省略。",
+            "whose 表所属，其后接名词；whose + n. = the + n. + of which/whom。",
+            "介词 + 关系代词：指物用 which，指人用 whom，不能用 that；介词选择看从句动词搭配。"
+          ],
+          "note": "关系代词在从句中作主语时不可省略；that 不能用于非限制性定语从句，也不能直接放在介词后。",
+          "source": "高中英语语法易错点整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "This is the house ______ windows face south.",
+              "answer": "whose",
+              "accept": [
+                "whose"
+              ],
+              "normalize": "en",
+              "explain": "先行词 house 与 windows 是所属关系，用 whose 作定语。",
+              "label": "定语从句"
+            },
+            {
+              "kind": "self",
+              "prompt": "用适当的引导词填空并说明：I'll never forget the days ______ we spent together. / This is the factory ______ we visited last year.",
+              "answer": "两空均填 that 或 which。\n要点：spend 与 visit 均为及物动词，从句缺宾语，所以用关系代词 that/which，而不能用 when/where；判断用关系代词还是关系副词，要看从句缺什么成分。",
+              "label": "定语从句"
+            }
+          ]
+        },
+        {
+          "id": "enx-u03-i10",
+          "title": "定语从句：关系副词",
+          "tags": [
+            "定语从句"
+          ],
+          "study": [
+            "关系副词 where 表地点、when 表时间、why 表原因，在从句中作状语。",
+            "不能只看先行词：先行词是地点/时间，但从句缺主语或宾语时，仍用 which/that。",
+            "the reason why... / the day when... / the city where...；the way 后可用 that/in which/省略。"
+          ],
+          "note": "关系副词 = 介词 + which：where = in/at which；when = on/in which；why = for which。",
+          "source": "高中英语语法易错点整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "This is the village ______ I spent my childhood.",
+              "answer": "where",
+              "accept": [
+                "where",
+                "in which"
+              ],
+              "normalize": "en",
+              "explain": "spend 的宾语是 my childhood，从句缺地点状语，用 where 或 in which。",
+              "label": "定语从句"
+            }
+          ]
+        },
+        {
+          "id": "enx-u03-i11",
+          "title": "非限制性定语从句",
+          "tags": [
+            "定语从句"
+          ],
+          "study": [
+            "非限制性定语从句用逗号与主句隔开，不用 that；指物用 which，指人用 who/whom。",
+            "which 可指代前面整个主句；as 引导的非限制性从句可位于句首、句中或句末，意为“正如”。",
+            "As is known to all, ... / He failed the exam, which made his parents sad."
+          ],
+          "note": "as 常与 know/see/expect/say 等连用，表“正如”；which 表“这一点”，不能置于句首。",
+          "source": "高中英语语法易错点整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "He failed the exam, ______ made his parents very sad.",
+              "answer": "which",
+              "accept": [
+                "which"
+              ],
+              "normalize": "en",
+              "explain": "先行词是前面整个主句，用 which 引导非限制性定语从句。",
+              "label": "定语从句"
+            },
+            {
+              "kind": "fixed",
+              "prompt": "______ is known to all, the earth moves around the sun.",
+              "answer": "As",
+              "accept": [
+                "As",
+                "as"
+              ],
+              "normalize": "en",
+              "explain": "As 引导非限制性定语从句置于句首，意为“正如”。",
+              "label": "定语从句"
+            }
+          ]
+        },
+        {
+          "id": "enx-u03-i12",
+          "title": "名词性从句",
+          "tags": [
+            "名词性从句"
+          ],
+          "study": [
+            "that 无词义、不充当成分；what 在从句中作主语/宾语/表语；whether/if 表“是否”。",
+            "主语从句、表语从句、同位语从句及介词后的宾语从句中的“是否”用 whether，不用 if。",
+            "宾语从句用陈述语序；that 引导主语从句常用 it 作形式主语：It is clear that...。"
+          ],
+          "note": "that 在宾语从句中可省略，在主语从句、表语从句、同位语从句中不可省略；what 不能换成 that。",
+          "source": "高中英语语法易错点整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "______ he will come to the party is still unknown.",
+              "answer": "Whether",
+              "accept": [
+                "Whether",
+                "whether"
+              ],
+              "normalize": "en",
+              "explain": "主语从句表“是否”，只能用 whether，不用 if；位于句首首字母大写。",
+              "label": "名词性从句"
+            },
+            {
+              "kind": "self",
+              "prompt": "改错：Do you know where does he live?",
+              "answer": "改为：Do you know where he lives?\n要点：宾语从句必须用陈述语序，不能把助动词 does 提到主语前；疑问词 where 仍保留。",
+              "label": "名词性从句"
+            }
+          ]
+        },
+        {
+          "id": "enx-u03-i13",
+          "title": "虚拟语气：if 条件句",
+          "tags": [
+            "虚拟语气"
+          ],
+          "study": [
+            "与现在事实相反：If + 过去式（be 用 were），主句用 would/could/might + do。",
+            "与过去事实相反：If + had done，主句用 would/could/might + have done。",
+            "与将来事实相反：If + 过去式/were to do/should do，主句用 would/could/might + do；省略 if 时 had/were/should 提前倒装。"
+          ],
+          "note": "主句与从句时间不一致时用混合虚拟：If you had studied hard, you would be a top student now.",
+          "source": "高中英语语法易错点整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "If I ______ (be) you, I would accept his offer.",
+              "answer": "were",
+              "accept": [
+                "were"
+              ],
+              "normalize": "en",
+              "explain": "与现在事实相反，be 动词统一用 were。",
+              "label": "虚拟语气"
+            },
+            {
+              "kind": "self",
+              "prompt": "翻译：如果我早一点出发，就不会错过火车了。",
+              "answer": "If I had set off earlier, I wouldn't have missed the train.\n要点：与过去事实相反，从句用 had done，主句用 would/could have done；也可写成 Had I set off earlier, I wouldn't have missed the train.（省略 if 的倒装）",
+              "label": "虚拟语气"
+            }
+          ]
+        },
+        {
+          "id": "enx-u03-i14",
+          "title": "虚拟语气：其他句型",
+          "tags": [
+            "虚拟语气"
+          ],
+          "study": [
+            "suggest/insist/order/demand/require/request 等动词后的宾语从句用 (should) do；suggest 表“暗示”、insist 表“坚持说”时用陈述语气。",
+            "wish + 过去式（现在）/ had done（过去）/ would do（将来）；would rather sb. did/had done。",
+            "It is time (that) sb. did/should do sth.；as if/as though 引导的从句常用虚拟语气。"
+          ],
+          "note": "宾语从句中的 should 可省略；be 动词用 (should) be；suggest 等词的名词形式（suggestion/advice/order）后的从句同样用 (should) do。",
+          "source": "高中英语语法易错点整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "The doctor suggested that he ______ (take) more exercise.",
+              "answer": "should take",
+              "accept": [
+                "should take",
+                "take",
+                "(should) take"
+              ],
+              "normalize": "en",
+              "explain": "suggest 表“建议”，宾语从句用 (should) do，should 可省略。",
+              "label": "虚拟语气"
+            },
+            {
+              "kind": "fixed",
+              "prompt": "I wish I ______ (know) the answer to the question now.",
+              "answer": "knew",
+              "accept": [
+                "knew"
+              ],
+              "normalize": "en",
+              "explain": "wish 后表示与现在事实相反的愿望，用过去式；be 用 were。",
+              "label": "虚拟语气"
+            }
+          ]
+        },
+        {
+          "id": "enx-u03-i15",
+          "title": "主谓一致",
+          "tags": [
+            "主谓一致"
+          ],
+          "study": [
+            "each/every/either/neither + 单数名词，以及 each/either/neither of + 复数名词，谓语用单数。",
+            "neither...nor... / either...or... / not only...but also... 遵循就近原则；as well as / with / together with 遵循就远原则。",
+            "a number of + 复数名词 + 复数谓语；the number of + 复数名词 + 单数谓语；there be 遵循就近原则。"
+          ],
+          "note": "many a + 单数名词用单数谓语；the population of... 作主语通常用单数；class/family/team 等集体名词视语境而定。",
+          "source": "高中英语语法易错点整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "The number of students in our school ______ (be) about 2,000.",
+              "answer": "is",
+              "accept": [
+                "is"
+              ],
+              "normalize": "en",
+              "explain": "the number of 表“……的数量”，谓语用单数。",
+              "label": "主谓一致"
+            },
+            {
+              "kind": "self",
+              "prompt": "改错：Each of the students have a dictionary.",
+              "answer": "改为：Each of the students has a dictionary.\n要点：each of + 复数名词作主语，谓语用单数；each 强调个体。",
+              "label": "主谓一致"
+            }
+          ]
+        },
+        {
+          "id": "enx-u03-i16",
+          "title": "倒装",
+          "tags": [
+            "倒装"
+          ],
+          "study": [
+            "never/seldom/little/hardly/not until/no sooner 等否定词或短语置于句首，主句用部分倒装（助动词/情态动词/be 提前）。",
+            "only + 状语（副词/介词短语/状语从句）置于句首，主句部分倒装；only 修饰主语时不倒装。",
+            "so/neither/nor 置于句首表“……也/也不”，用部分倒装；as 引导让步状语从句时，表语/副词/动词原形提前；虚拟条件句省略 if 时，had/were/should 提前。"
+          ],
+          "note": "Not until 引导的从句本身不倒装，主句倒装；Not only...but also... 连接分句时，not only 后的分句倒装，but also 后的分句不倒装。",
+          "source": "高中英语语法易错点整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "Not until he came back ______ we know the truth.",
+              "answer": "did",
+              "accept": [
+                "did"
+              ],
+              "normalize": "en",
+              "explain": "Not until 引导的从句置于句首，主句用部分倒装；主句为一般过去时，助动词用 did。",
+              "label": "倒装"
+            },
+            {
+              "kind": "self",
+              "prompt": "翻译：只有用这种方法，我们才能解决这个问题。",
+              "answer": "Only in this way can we solve the problem.\n要点：only + 介词短语置于句首，主句部分倒装，把情态动词 can 提到主语 we 前；Only 修饰主语时不倒装。",
+              "label": "倒装"
+            }
+          ]
+        },
+        {
+          "id": "enx-u03-i17",
+          "title": "情态动词",
+          "tags": [
+            "情态动词"
+          ],
+          "study": [
+            "must 表肯定推测“一定”，can't 表否定推测“不可能”；may/might 表“可能/也许”。",
+            "needn't have done 表“本没必要做却做了”；should/ought to have done 表“本应该做而未做”；could have done 表“本可以做而未做”。",
+            "must have done 表对过去的肯定推测；can't have done 表对过去的否定推测；must 引导的问句，否定回答用 needn't/don't have to。"
+          ],
+          "note": "mustn't 表禁止，不表推测；can 表理论上的可能，may 表事实上的可能；need 作情态动词只用于疑问句和否定句。",
+          "source": "高中英语语法易错点整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "You ______ have told him the news—it was supposed to be a secret.",
+              "answer": "shouldn't",
+              "accept": [
+                "shouldn't",
+                "should not"
+              ],
+              "normalize": "en",
+              "explain": "shouldn't have done 表“本不该做却做了”。",
+              "label": "情态动词"
+            },
+            {
+              "kind": "self",
+              "prompt": "用 must, mustn't, needn't, can't 填空并说明：—Must I finish it today? —No, you ______. / The light is off, so he ______ be at home. / You ______ smoke here.",
+              "answer": "—No, you needn't. / He can't be at home. / You mustn't smoke here.\n要点：must 问句的否定回答用 needn't 或 don't have to；can't 表否定推测“不可能”；mustn't 表禁止。",
+              "label": "情态动词"
+            }
+          ]
+        },
+        {
+          "id": "enx-u03-i18",
+          "title": "冠词",
+          "tags": [
+            "冠词"
+          ],
+          "study": [
+            "a/an 表泛指，辅音音素前用 a，元音音素前用 an；the 表特指，用于序数词、最高级、独一无二的事物前。",
+            "the + 形容词/分词表一类人（the rich/young）；the + 比较级表“越……越……”；抽象名词具体化可加 a/an（a success/pleasure）。",
+            "零冠词：球类、棋类、学科、三餐、季节（泛指）、by bus/on foot 等固定搭配；注意 in hospital（住院）与 in the hospital（在医院）。"
+          ],
+          "note": "判断 a/an 看读音不看字母：an hour, an honest boy, a useful book, a university；the + 比较级，the + 比较级。",
+          "source": "高中英语语法易错点整理",
+          "quizzes": [
+            {
+              "kind": "fixed",
+              "prompt": "He is ______ honest boy and we all like him.",
+              "answer": "an",
+              "accept": [
+                "an"
+              ],
+              "normalize": "en",
+              "explain": "honest 的 h 不发音，以元音音素开头，用 an。",
+              "label": "冠词"
+            },
+            {
+              "kind": "fixed",
+              "prompt": "______ more you read, ______ better you will understand.",
+              "answer": "The; the",
+              "accept": [
+                "The; the",
+                "The,the",
+                "the; the",
+                "the the",
+                "The the",
+                "the,the"
+              ],
+              "normalize": "en",
+              "explain": "“the + 比较级，the + 比较级”表示“越……，越……”。",
+              "label": "冠词"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enx-u04",
+      "name": "书面表达万能句型",
+      "group": "专项",
+      "order": 4,
+      "desc": "按建议信、邀请信、申请信、感谢信、道歉信、求助信、通知、读后续写和议论文整理可迁移的句型，配参考段落与要点。",
+      "source": "高考英语书面表达常用句型整理",
+      "items": [
+        {
+          "id": "enx-u04-i01",
+          "title": "建议信：开头与提出建议",
+          "tags": [
+            "书面表达",
+            "建议信"
+          ],
+          "study": [
+            "I am sorry to hear that you are having trouble adapting to senior high school life. I am writing to offer you some practical suggestions.",
+            "It would be advisable for you to make a study plan and manage your time wisely.",
+            "If I were you, I would join a school club. / Why not communicate with your teachers?"
+          ],
+          "note": "建议信开头先回应对方问题、点明写信目的；主体用 First/Besides/Finally 分层，句式尽量多样。",
+          "source": "高考英语书面表达常用句型整理",
+          "quizzes": [
+            {
+              "kind": "self",
+              "prompt": "请写出建议信的开头段和两条建议（朋友李明来信说难以适应高中生活），并标注可用句型。",
+              "answer": "I am sorry to hear that you are having trouble adapting to senior high school life. I am writing to offer you some practical suggestions.\nFirst, it would be advisable for you to make a study plan and manage your time wisely. Besides, why not join a school club? It can help you make new friends and relax.\n要点：\n1. 开头：表示理解/回应问题 + 点明写信目的（I am writing to offer you some suggestions on...）。\n2. 建议句式：It would be advisable/beneficial for sb. to do...；Why not do...?；If I were you, I would...。\n3. advice/suggestions 后常接 on/about + 名词或 doing；用 First/Besides/Finally 衔接。",
+              "label": "建议信"
+            }
+          ]
+        },
+        {
+          "id": "enx-u04-i02",
+          "title": "建议信：结尾",
+          "tags": [
+            "书面表达",
+            "建议信"
+          ],
+          "study": [
+            "I hope you will find these suggestions helpful/useful.",
+            "I would be grateful if you could take my advice into consideration.",
+            "Looking forward to hearing from you soon."
+          ],
+          "note": "结尾表达祝愿和期待反馈，语气真诚；不要把建议写成命令。",
+          "source": "高考英语书面表达常用句型整理",
+          "quizzes": [
+            {
+              "kind": "self",
+              "prompt": "写出建议信的结尾段（至少两种表达），并标注句型。",
+              "answer": "Finally, I hope you will find these suggestions helpful. I would be grateful if you could take my advice into consideration. Looking forward to hearing from you soon.\n要点：\n1. 祝愿：I hope (that) these suggestions are of some help to you.\n2. 礼貌请求：I would appreciate it if you could... / I would be grateful if you could...。\n3. 期待回复：Looking forward to hearing from you soon. / I am looking forward to your early reply.",
+              "label": "建议信"
+            }
+          ]
+        },
+        {
+          "id": "enx-u04-i03",
+          "title": "邀请信",
+          "tags": [
+            "书面表达",
+            "邀请信"
+          ],
+          "study": [
+            "On behalf of our class, I would like to invite you to attend our English Festival.",
+            "The festival will be held in the school hall from 2 p.m. to 5 p.m. this Friday.",
+            "We would feel much honored if you could come. / Looking forward to your early reply."
+          ],
+          "note": "写清活动名称、时间、地点、内容，说明邀请理由；结尾可询问对方能否出席。",
+          "source": "高考英语书面表达常用句型整理",
+          "quizzes": [
+            {
+              "kind": "self",
+              "prompt": "请写一封邀请信的正文（邀请外教参加学校英语节，说明时间、地点和活动内容），并标注句型。",
+              "answer": "On behalf of our class, I would like to invite you to attend our English Festival, which will be held in the school auditorium from 2 p.m. to 5 p.m. this Friday. The festival includes an English speech contest, a drama performance and a singing competition. We would feel much honored if you could come, and I am sure you will enjoy yourself.\n要点：\n1. 开头：On behalf of..., I would like to invite you to...。\n2. 写清活动名称、时间、地点和内容；可用 which 引导非限制性定语从句。\n3. 结尾：We would feel much honored if you could come. / Looking forward to your early reply.",
+              "label": "邀请信"
+            }
+          ]
+        },
+        {
+          "id": "enx-u04-i04",
+          "title": "申请信：开头与申请理由",
+          "tags": [
+            "书面表达",
+            "申请信"
+          ],
+          "study": [
+            "I am writing to apply for the position of volunteer advertised in the school newspaper.",
+            "I believe I am qualified for the job because I have relevant experience and a strong sense of responsibility.",
+            "I would appreciate it if you could give me an opportunity to have an interview."
+          ],
+          "note": "申请信开头写明申请职位/项目及信息来源，主体陈述资格与优势，结尾表达感谢和期待。",
+          "source": "高考英语书面表达常用句型整理",
+          "quizzes": [
+            {
+              "kind": "self",
+              "prompt": "请写出申请信的开头段（申请暑期志愿者），说明信息来源和申请理由。",
+              "answer": "I am writing to apply for the position of volunteer for the summer camp advertised in the school newspaper. I believe I am qualified for the job because I have relevant experience and a strong sense of responsibility. I would appreciate it if you could give me an opportunity to have an interview.\n要点：\n1. 开头点明申请职位及信息来源：I am writing to apply for... advertised in...。\n2. 说明申请理由/资格：I believe I am qualified for... because...。\n3. 结尾礼貌表达感谢和期待：I would appreciate it if you could...。",
+              "label": "申请信"
+            }
+          ]
+        },
+        {
+          "id": "enx-u04-i05",
+          "title": "申请信：优势与结尾",
+          "tags": [
+            "书面表达",
+            "申请信"
+          ],
+          "study": [
+            "Not only am I fluent in English, but I am also good at communicating with others.",
+            "I have worked as a volunteer for the community for two years, which has made me more patient and responsible.",
+            "I would appreciate it if you could take my application into consideration."
+          ],
+          "note": "Not only...but also... 连接分句且 not only 位于句首时，前一个分句要部分倒装；which 可引导非限制性定语从句评价前文。",
+          "source": "高考英语书面表达常用句型整理",
+          "quizzes": [
+            {
+              "kind": "self",
+              "prompt": "请写出申请信中说明自身优势的句子（至少两句，至少使用一种高级句式），并给出结尾。",
+              "answer": "Not only am I fluent in English, but I am also good at communicating with others. In addition, I have worked as a volunteer for the community for two years, which has made me more patient and responsible. I would appreciate it if you could take my application into consideration.\n要点：\n1. Not only 位于句首时前一分句部分倒装：Not only am I...。\n2. 用 which 引导非限制性定语从句说明经历带来的改变。\n3. 结尾：I would appreciate it if you could take my application into consideration.",
+              "label": "申请信"
+            }
+          ]
+        },
+        {
+          "id": "enx-u04-i06",
+          "title": "感谢信",
+          "tags": [
+            "书面表达",
+            "感谢信"
+          ],
+          "study": [
+            "I am writing to express my sincere gratitude for your help during my stay in London.",
+            "I am deeply grateful to you for... / Thank you for your generous help and encouragement.",
+            "Without your help, I couldn't have finished the project on time."
+          ],
+          "note": "感谢信要具体说明感谢的原因和帮助带来的变化，结尾可再次致谢并表达祝愿。",
+          "source": "高考英语书面表达常用句型整理",
+          "quizzes": [
+            {
+              "kind": "self",
+              "prompt": "请写一封感谢信的正文（感谢外教在英语学习上的帮助），至少使用一种高级句式。",
+              "answer": "I am writing to express my sincere gratitude for your help with my English study during the past year. It was your patience and encouragement that made me confident in speaking English. Without your help, I couldn't have made such great progress. Thank you again, and I wish you all the best.\n要点：\n1. 开头：I am writing to express my sincere gratitude for...。\n2. 具体说明帮助及影响；可用强调句 It was...that... 和虚拟语气 Without your help, I couldn't have done...。\n3. 结尾再次致谢并表达祝愿。",
+              "label": "感谢信"
+            }
+          ]
+        },
+        {
+          "id": "enx-u04-i07",
+          "title": "道歉信",
+          "tags": [
+            "书面表达",
+            "道歉信"
+          ],
+          "study": [
+            "I am writing to apologize for not being able to attend your party.",
+            "Please accept my sincere apology for... / I am terribly sorry that...",
+            "I would appreciate it if you could understand my situation."
+          ],
+          "note": "道歉信先致歉并说明原因，再提出补救办法或表达祝愿；语气诚恳。",
+          "source": "高考英语书面表达常用句型整理",
+          "quizzes": [
+            {
+              "kind": "self",
+              "prompt": "请写一封道歉信的正文（因突然生病不能参加朋友的生日聚会），说明原因并提出补救办法。",
+              "answer": "I am terribly sorry that I can't attend your birthday party this Saturday because I have caught a bad cold and the doctor has advised me to stay in bed. Please accept my sincere apology for any inconvenience I have caused. I have prepared a gift for you and I hope we can meet another day. I would appreciate it if you could understand my situation.\n要点：\n1. 先致歉：I am terribly sorry that... / Please accept my sincere apology for...。\n2. 说明原因，语气诚恳；提出补救办法，如另约时间、补送礼物。\n3. 结尾请求理解：I would appreciate it if you could understand my situation.",
+              "label": "道歉信"
+            }
+          ]
+        },
+        {
+          "id": "enx-u04-i08",
+          "title": "求助/咨询信",
+          "tags": [
+            "书面表达",
+            "求助信"
+          ],
+          "study": [
+            "I am writing to ask you for some help with... / I wonder if you could do me a favor.",
+            "I am writing to inquire about... / I would like to know more details about...",
+            "I would appreciate it if you could reply at your earliest convenience."
+          ],
+          "note": "求助/咨询信要直接说明请求或问题，提供必要背景，结尾表达感谢并期待回复。",
+          "source": "高考英语书面表达常用句型整理",
+          "quizzes": [
+            {
+              "kind": "self",
+              "prompt": "请写一封咨询信的正文（向学校图书馆询问如何借阅电子书），并标注句型。",
+              "answer": "I am writing to ask you for some help with borrowing e-books from the school library. I would like to know whether I need to register first and how many books I can borrow at a time. Could you please tell me the steps in detail? I would appreciate it if you could reply at your earliest convenience.\n要点：\n1. 开头说明请求：I am writing to ask you for some help with... / I wonder if you could do me a favor.。\n2. 具体说明想了解的信息：I would like to know whether... / Could you please tell me...?。\n3. 结尾：I would appreciate it if you could reply at your earliest convenience.",
+              "label": "咨询信"
+            }
+          ]
+        },
+        {
+          "id": "enx-u04-i09",
+          "title": "通知/告知信",
+          "tags": [
+            "书面表达",
+            "通知"
+          ],
+          "study": [
+            "I am writing to inform you that a lecture on Chinese culture will be held in our school.",
+            "To raise awareness of traditional culture, the activity is scheduled to take place...",
+            "All students are welcome to participate. Please sign up before this Friday."
+          ],
+          "note": "通知语言简洁，时间、地点、活动、对象等要点齐全；常用被动语态和一般将来时。",
+          "source": "高考英语书面表达常用句型整理",
+          "quizzes": [
+            {
+              "kind": "self",
+              "prompt": "请写一则通知（学校将举办传统文化讲座），包含时间、地点、内容和报名方式。",
+              "answer": "To raise awareness of traditional Chinese culture, a lecture will be held in the school lecture hall at 3 p.m. on Friday, June 20. Professor Wang from the Chinese Department will give a talk on Chinese poetry and its influence on modern life. All students are welcome to attend. Please sign up at the Students' Union office before this Wednesday.\n要点：\n1. 开头说明活动目的和名称：To raise awareness of..., a lecture will be held...。\n2. 写清时间、地点、主讲人和内容。\n3. 说明参加对象和报名方式：All students are welcome to... / Please sign up before...。",
+              "label": "通知"
+            }
+          ]
+        },
+        {
+          "id": "enx-u04-i10",
+          "title": "读后续写：动作描写",
+          "tags": [
+            "书面表达",
+            "读后续写"
+          ],
+          "study": [
+            "She froze, her heart pounding wildly.（独立主格）",
+            "Without a second thought, he dashed toward the boy and pulled him out of the water.",
+            "Having made up his mind, he took a deep breath and stepped onto the stage."
+          ],
+          "note": "用具体动作链代替抽象概括，适当加入非谓语/独立主格，使句子紧凑、画面感强。",
+          "source": "高考英语书面表达常用句型整理",
+          "quizzes": [
+            {
+              "kind": "self",
+              "prompt": "用 3 个句子描写“听到喊声后，他迅速跑向河边救人”的动作过程，至少使用两种非谓语结构。",
+              "answer": "Hearing a cry for help, he dashed toward the river without hesitation, his heart pounding wildly.\nHe threw off his coat and jumped into the water, swimming as fast as he could.\nGrabbing the boy's arm, he pulled him toward the bank with all his strength.\n要点：\n1. 用具体动词链（dashed, threw off, jumped, grabbed, pulled）呈现动作。\n2. 非谓语：Hearing... 表主动；swimming... / Grabbing... 表伴随动作。\n3. 独立主格：his heart pounding wildly 补充细节，增强画面感。",
+              "label": "读后续写"
+            }
+          ]
+        },
+        {
+          "id": "enx-u04-i11",
+          "title": "读后续写：情绪描写",
+          "tags": [
+            "书面表达",
+            "读后续写"
+          ],
+          "study": [
+            "A wave of relief washed over him when he heard the news.",
+            "Tears welled up in her eyes, and she could hardly speak.",
+            "His face lit up with joy. / Her heart sank at the sight."
+          ],
+          "note": "通过表情、动作、生理反应和环境烘托表现情绪，避免反复使用 happy/sad。",
+          "source": "高考英语书面表达常用句型整理",
+          "quizzes": [
+            {
+              "kind": "self",
+              "prompt": "分别用一句话描写“得知获奖后的喜悦”和“得知失败后的失落”，至少使用一种高级句式。",
+              "answer": "Overcome with joy, she jumped up and hugged her mother, tears of excitement rolling down her cheeks.\nHis heart sank at the sight of the failed test paper, and he stood there in silence, unable to say a word.\n要点：\n1. 喜悦：Overcome with joy（过去分词短语作状语）+ 动作 + 独立主格细节。\n2. 失落：His heart sank at the sight of...，用动作和沉默烘托情绪。\n3. 避免只写 She was very happy / He was very sad。",
+              "label": "读后续写"
+            }
+          ]
+        },
+        {
+          "id": "enx-u04-i12",
+          "title": "读后续写：结尾升华",
+          "tags": [
+            "书面表达",
+            "读后续写"
+          ],
+          "study": [
+            "It was then that I realized that small acts of kindness could make a big difference.",
+            "What happened that day taught me a lesson: never judge a person by his appearance.",
+            "From that day on, ... / Whenever I look back on that experience, I feel a warm sense of pride."
+          ],
+          "note": "结尾用强调句、主语从句或 From that day on... 呼应前文、点明主题，避免空发议论。",
+          "source": "高考英语书面表达常用句型整理",
+          "quizzes": [
+            {
+              "kind": "self",
+              "prompt": "请为“帮助一位陌生人后受到启发”的读后续写写一个结尾段（2-3 句），并说明设计思路。",
+              "answer": "It was then that I realized that a small act of kindness could bring warmth to others. From that day on, I have been ready to lend a helping hand whenever someone is in need. What happened that day taught me a lesson: kindness is never wasted.\n要点：\n1. 用 It was then that... 强调句点明顿悟时刻。\n2. 用 From that day on... 说明转变，并与前文情节呼应。\n3. 用 What happened that day taught me a lesson... 总结主题，避免空发议论。",
+              "label": "读后续写"
+            }
+          ]
+        },
+        {
+          "id": "enx-u04-i13",
+          "title": "议论文：观点句",
+          "tags": [
+            "书面表达",
+            "议论文"
+          ],
+          "study": [
+            "From my perspective, ... / As far as I am concerned, ...",
+            "There is no denying that... / It is widely believed that...",
+            "On the one hand, ...; on the other hand, ... / However, every coin has two sides."
+          ],
+          "note": "议论文开头亮明观点，观点句要简洁、明确；主体可用 On the one hand...on the other hand... 展开对比。",
+          "source": "高考英语书面表达常用句型整理",
+          "quizzes": [
+            {
+              "kind": "self",
+              "prompt": "以“中学生是否应该带手机进校园”为话题，写出观点句和两个理由句。",
+              "answer": "From my perspective, students should not be allowed to bring mobile phones into the classroom.\nThere is no denying that mobile phones can be useful learning tools, but they also distract students from their studies. What's more, spending too much time on them may harm students' eyesight.\n要点：\n1. 观点句：From my perspective, ... / As far as I am concerned, ...。\n2. 理由句：There is no denying that...；What's more...。\n3. 观点要明确，理由要具体，避免空泛。",
+              "label": "议论文"
+            }
+          ]
+        },
+        {
+          "id": "enx-u04-i14",
+          "title": "议论文：结尾与呼吁",
+          "tags": [
+            "书面表达",
+            "议论文"
+          ],
+          "study": [
+            "In conclusion, we should take immediate action to...",
+            "It is high time that we took effective measures to protect our environment.",
+            "Only in this way can we build a harmonious society."
+          ],
+          "note": "结尾总结观点、提出呼吁或建议；It is high time that... 从句用过去式；Only in this way 位于句首时主句倒装。",
+          "source": "高考英语书面表达常用句型整理",
+          "quizzes": [
+            {
+              "kind": "self",
+              "prompt": "请写一个议论文结尾段（主题：保护环境），至少使用一种高级句式。",
+              "answer": "In conclusion, protecting the environment is everyone's responsibility. It is high time that we took immediate action to reduce waste and save energy. Only in this way can we build a greener and more harmonious world.\n要点：\n1. In conclusion 总结观点。\n2. It is high time that + 过去式，表示“是时候做某事了”。\n3. Only in this way 位于句首，主句部分倒装：can we build...。",
+              "label": "议论文"
+            }
+          ]
+        },
+        {
+          "id": "enx-u04-i15",
+          "title": "万能高级句型：非谓语、强调、倒装、定语从句",
+          "tags": [
+            "书面表达",
+            "高级句式"
+          ],
+          "study": [
+            "Seeing the boy fall into the river, he jumped in without hesitation.（非谓语作状语）",
+            "It was his quick action that saved the boy's life. / It was not until then that I realized the importance of teamwork.（强调句）",
+            "Only in this way can we... / Not only did he..., but he also... / ..., which inspired everyone present.（倒装与非限制性定语从句）"
+          ],
+          "note": "高级句式要服务于表达，不宜堆砌；强调句判断方法：去掉 It is/was...that... 后句子仍完整。",
+          "source": "高考英语书面表达常用句型整理",
+          "quizzes": [
+            {
+              "kind": "self",
+              "prompt": "用三种不同高级句式表达：他毫不犹豫地跳进河里，救起了男孩。",
+              "answer": "Having seen the boy fall into the river, he jumped in without hesitation and saved him.\nIt was his quick action that saved the boy's life.\nNot only did he jump in without hesitation, but he also managed to save the boy.\n要点：\n1. 非谓语作状语：先于谓语发生的动作可用 having done。\n2. 强调句：It is/was + 被强调部分 + that/who + 其他；去掉 It is...that... 句子仍完整。\n3. 倒装：Not only 位于句首，前一分句部分倒装；后一分句不倒装。",
+              "label": "高级句式"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "普通高中英语课程标准（2017年版2020年修订）",
+      "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html",
+      "note": "教育部教材〔2020〕3号通知及课程标准附件；英语课标的语言知识要求是词汇、语法范围的首要依据。"
+    },
+    {
+      "name": "中国教育考试网·普通高等学校招生全国统一考试（高考试题评析）",
+      "url": "https://gaokao.neea.edu.cn/html1/folder/1509/4950-1.htm",
+      "note": "教育部教育考试院官网栏目，含历年高考英语全国卷试题评析，用于核对考查方向。"
+    },
+    {
+      "name": "《中国考试》2024年第7期·2024年高考英语全国卷试题评析",
+      "url": "https://cexam.neea.edu.cn/CN/volumn/volumn_97.shtml",
+      "note": "教育部教育考试院对高考英语命题思路与能力考查的分析，强调基础语言知识在语篇中的运用。"
+    },
+    {
+      "name": "2024年高考英语语法填空考点分析及教学建议",
+      "url": "http://site.sxjybk.com/jsb/20240714/html/content_20240714004002.htm",
+      "note": "结合新课标卷真题分析非谓语、词性转换、冠词、定语从句等考点，用于筛选语法易错点。"
+    }
+  ]
+}
